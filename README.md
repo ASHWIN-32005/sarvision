@@ -689,6 +689,8 @@ download one at a time and upload to the app without cloning anything.
 
 **SAR or optical?** Both — 440 SAR images and 210 optical, and the deployed model is trained on both. Which folder is which sensor, how the SAR pseudo-RGB channels are built, measured per-class accuracy on the bundled optical tiles, and the two limitations of the dual-modality claim are all in **[MODALITY.md](MODALITY.md)**.
 
+**Where the images came from** — four public datasets for the classifier (EuroSAT, SEN12MS, RESISC45, and Sentinel-1 scenes processed here) plus Kuro Siwo and AIDER for flood detection, with per-class counts and the required citations: **[SOURCES.md](SOURCES.md)**.
+
 Provenance for **every** image this project uses — including sets not
 redistributed here — is in **[IMAGE_INDEX.md](IMAGE_INDEX.md)**. Licences and
 required credits are in **[ATTRIBUTION.md](ATTRIBUTION.md)**.
