@@ -37,3 +37,4 @@ upload_parts/
 # ---- OS ----
 .DS_Store
 Thumbs.db
+PROOF_PACK.new/
