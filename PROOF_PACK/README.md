@@ -38,6 +38,7 @@ python3 verify/v3_flood_sar.py       # all three SAR flood validations
 python3 verify/v4_flood_photo.py     # photo detector, threshold sweep
 python3 verify/v6_training.py        # epochs, early stopping, hyperparameters
 python3 verify/v7_data_provenance.py # class x source matrix, confound report
+python3 verify/v9_modality.py        # SAR *and* optical present; model reads both
 ```
 
 One more needs the project, because it retrains the head:
@@ -120,6 +121,14 @@ prints the full class x source matrix.
 Consequence: Desert's near-perfect score is an **upper bound**.
 
 **And a later experiment showed this is not a Desert-specific problem.**
+`verify/v9_modality.py` answers "are these images SAR or optical?" — it
+counts both modalities out of `sample_images/` and then scores the bundled
+optical tiles, which come from the held-out validation split, with the app's
+own model and preprocessing. Measured: 440 SAR images, 210 optical, and
+100.0% on 120 held-out optical tiles. Read it with v8, not alone: the model
+handles both modalities because it was trained on both, not because it
+generalises across sensors.
+
 `verify/v8_cross_source.py` holds out one source of one class, retrains, and
 tests on exactly those held-out images:
 

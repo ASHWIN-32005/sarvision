@@ -20,19 +20,34 @@ OUT = os.path.join(ROOT, "SAMPLE_IMAGES.md")
 GROUPS = {
     "flood_sar_pakistan2022": (
         "Sentinel-1 before/after pairs, 2022 Pakistan floods — same ground footprint",
+        "SAR \u2014 Sentinel-1 C-band, VV/VH",
         "Kuro Siwo", "MIT",
         "Flood Extent panel, **Satellite (SAR)** mode. Upload the `__1_BEFORE` "
         "file as Before and the `__2_AFTER` file as After."),
     "flood_photos_aider": (
         "Real aerial photographs of real floods, and non-flood controls",
+        "Optical \u2014 ordinary RGB photographs from aircraft/drone",
         "AIDER", "CC BY 4.0",
         "Flood Extent panel, **Photograph** mode. A single image in the After "
         "box is enough — Before is optional there."),
-    "land_cover": (
-        "Land-cover tiles for the seven classes the model predicts",
-        "SEN12MS and ESA Copernicus Sentinel-1/2", "CC BY 4.0 / Copernicus open licence",
+    "land_cover_sar": (
+        "Land-cover tiles for the seven classes the model predicts — "
+        "**SAR (radar)** imagery",
+        "SAR \u2014 Sentinel-1 C-band, VV/VH, pseudo-RGB",
+        "SEN12MS and ESA Copernicus Sentinel-1", "CC BY 4.0 / Copernicus open licence",
         "Classify & Explain panel. Upload one image to get a class, a "
-        "confidence and a Grad-CAM overlay."),
+        "confidence and a Grad-CAM overlay. These are what the dual-branch "
+        "model's SAR branch was trained on."),
+    "land_cover_optical": (
+        "Land-cover tiles for six of the seven classes — "
+        "**optical (visible-light)** imagery, so both modalities of this "
+        "multi-source project are represented",
+        "Optical \u2014 Sentinel-2 RGB bands (B4/B3/B2)",
+        "EuroSAT", "MIT",
+        "Classify & Explain panel, same as the SAR tiles. **No Desert folder:** "
+        "EuroSAT has no Desert class, and the only optical Desert images in the "
+        "project are RESISC45, which is research-use-only and is therefore not "
+        "redistributed here."),
 }
 
 
@@ -56,8 +71,9 @@ def main():
         gdir = os.path.join(SAMPLES, group)
         if not os.path.isdir(gdir):
             continue
-        what, src, lic, how = GROUPS.get(
-            group, (group, "see ATTRIBUTION.md", "see ATTRIBUTION.md", ""))
+        what, modality, src, lic, how = GROUPS.get(
+            group, (group, "see ATTRIBUTION.md", "see ATTRIBUTION.md",
+                    "see ATTRIBUTION.md", ""))
         files = []
         for dp, _, fs in os.walk(gdir):
             for f in sorted(fs):
@@ -68,6 +84,7 @@ def main():
         total += len(files)
         L.append(f"\n## {group}  — {len(files)} images\n")
         L.append(f"{what}\n")
+        L.append(f"**Modality:** {modality}\n")
         L.append(f"**Source:** {src}  **Licence:** {lic}\n")
         if how:
             L.append(f"**How to use:** {how}\n")

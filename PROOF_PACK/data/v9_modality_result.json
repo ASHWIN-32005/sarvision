@@ -1,0 +1,37 @@
+{
+  "sar": 440,
+  "optical": 210,
+  "optical_per_class": {
+    "Forest": [
+      20,
+      20,
+      100.0
+    ],
+    "Highway": [
+      20,
+      20,
+      99.3
+    ],
+    "Industrial": [
+      20,
+      20,
+      99.9
+    ],
+    "Residential": [
+      20,
+      20,
+      99.9
+    ],
+    "River": [
+      20,
+      20,
+      98.9
+    ],
+    "Sea_Lake": [
+      20,
+      20,
+      100.0
+    ]
+  },
+  "optical_overall_pct": 100.0
+}

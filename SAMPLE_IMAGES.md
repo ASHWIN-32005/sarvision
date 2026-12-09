@@ -13,6 +13,8 @@ Links point at `ASHWIN-32005/sarvision` on branch `main`.
 
 Real aerial photographs of real floods, and non-flood controls
 
+**Modality:** Optical — ordinary RGB photographs from aircraft/drone
+
 **Source:** AIDER  **Licence:** CC BY 4.0
 
 **How to use:** Flood Extent panel, **Photograph** mode. A single image in the After box is enough — Before is optional there.
@@ -113,6 +115,8 @@ Real aerial photographs of real floods, and non-flood controls
 ## flood_sar_pakistan2022  — 300 images
 
 Sentinel-1 before/after pairs, 2022 Pakistan floods — same ground footprint
+
+**Modality:** SAR — Sentinel-1 C-band, VV/VH
 
 **Source:** Kuro Siwo  **Licence:** MIT
 
@@ -421,158 +425,293 @@ Sentinel-1 before/after pairs, 2022 Pakistan floods — same ground footprint
 | `pakistan2022_0d9a8be7__1_BEFORE_20220619.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/flood_sar_pakistan2022/pakistan2022_0d9a8be7__1_BEFORE_20220619.png) |
 | `pakistan2022_0d9a8be7__2_AFTER_20220911.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/flood_sar_pakistan2022/pakistan2022_0d9a8be7__2_AFTER_20220911.png) |
 
-## land_cover  — 140 images
+## land_cover_optical  — 120 images
 
-Land-cover tiles for the seven classes the model predicts
+Land-cover tiles for six of the seven classes — **optical (visible-light)** imagery, so both modalities of this multi-source project are represented
 
-**Source:** SEN12MS and ESA Copernicus Sentinel-1/2  **Licence:** CC BY 4.0 / Copernicus open licence
+**Modality:** Optical — Sentinel-2 RGB bands (B4/B3/B2)
 
-**How to use:** Classify & Explain panel. Upload one image to get a class, a confidence and a Grad-CAM overlay.
+**Source:** EuroSAT  **Licence:** MIT
+
+**How to use:** Classify & Explain panel, same as the SAR tiles. **No Desert folder:** EuroSAT has no Desert class, and the only optical Desert images in the project are RESISC45, which is research-use-only and is therefore not redistributed here.
 
 | image | download |
 |---|---|
-| `ROIs2017_winter_s1_103_p104.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p104.png) |
-| `ROIs2017_winter_s1_103_p132.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p132.png) |
-| `ROIs2017_winter_s1_103_p153.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p153.png) |
-| `ROIs2017_winter_s1_103_p157.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p157.png) |
-| `ROIs2017_winter_s1_103_p37.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p37.png) |
-| `ROIs2017_winter_s1_103_p536.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p536.png) |
-| `ROIs2017_winter_s1_103_p567.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p567.png) |
-| `ROIs2017_winter_s1_103_p626.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p626.png) |
-| `ROIs2017_winter_s1_103_p627.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p627.png) |
-| `ROIs2017_winter_s1_103_p654.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p654.png) |
-| `ROIs2017_winter_s1_103_p68.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p68.png) |
-| `ROIs2017_winter_s1_103_p771.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p771.png) |
-| `ROIs2017_winter_s1_103_p839.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p839.png) |
-| `ROIs2017_winter_s1_103_p94.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p94.png) |
-| `ROIs2017_winter_s1_103_p97.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_103_p97.png) |
-| `ROIs2017_winter_s1_107_p347.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_107_p347.png) |
-| `ROIs2017_winter_s1_107_p577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_107_p577.png) |
-| `ROIs2017_winter_s1_107_p601.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_107_p601.png) |
-| `ROIs2017_winter_s1_107_p606.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_107_p606.png) |
-| `ROIs2017_winter_s1_107_p607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Forest/ROIs2017_winter_s1_107_p607.png) |
-| `S1_real_River_Rhine_Cologne_site1.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/S1_real_River_Rhine_Cologne_site1.png) |
-| `river_bonn_to_cologne_south_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_00.png) |
-| `river_bonn_to_cologne_south_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_01.png) |
-| `river_bonn_to_cologne_south_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_02.png) |
-| `river_bonn_to_cologne_south_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_03.png) |
-| `river_bonn_to_cologne_south_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_04.png) |
-| `river_bonn_to_cologne_south_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_05.png) |
-| `river_bonn_to_cologne_south_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_06.png) |
-| `river_bonn_to_cologne_south_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_07.png) |
-| `river_bonn_to_cologne_south_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_08.png) |
-| `river_bonn_to_cologne_south_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_09.png) |
-| `river_bonn_to_cologne_south_10.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_10.png) |
-| `river_bonn_to_cologne_south_11.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_11.png) |
-| `river_bonn_to_cologne_south_12.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_12.png) |
-| `river_bonn_to_cologne_south_13.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_bonn_to_cologne_south_13.png) |
-| `river_cologne_center_to_cologne_north_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_cologne_center_to_cologne_north_00.png) |
-| `river_cologne_center_to_cologne_north_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_cologne_center_to_cologne_north_01.png) |
-| `river_cologne_center_to_cologne_north_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_cologne_center_to_cologne_north_02.png) |
-| `river_cologne_center_to_cologne_north_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_cologne_center_to_cologne_north_03.png) |
-| `river_cologne_center_to_cologne_north_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/River/river_cologne_center_to_cologne_north_04.png) |
-| `S1_real_Highway_LA_JudgeHarryPregersonInterchange_tight.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/S1_real_Highway_LA_JudgeHarryPregersonInterchange_tight.png) |
-| `S1_real_Highway_LA_JudgeHarryPregersonInterchange_wide.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/S1_real_Highway_LA_JudgeHarryPregersonInterchange_wide.png) |
-| `highway_I105_lax_norwalk_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_00.png) |
-| `highway_I105_lax_norwalk_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_01.png) |
-| `highway_I105_lax_norwalk_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_02.png) |
-| `highway_I105_lax_norwalk_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_03.png) |
-| `highway_I105_lax_norwalk_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_04.png) |
-| `highway_I105_lax_norwalk_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_05.png) |
-| `highway_I105_lax_norwalk_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_06.png) |
-| `highway_I105_lax_norwalk_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_07.png) |
-| `highway_I105_lax_norwalk_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_08.png) |
-| `highway_I105_lax_norwalk_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I105_lax_norwalk_09.png) |
-| `highway_I10_santamonica_sanbernardino_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_00.png) |
-| `highway_I10_santamonica_sanbernardino_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_01.png) |
-| `highway_I10_santamonica_sanbernardino_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_02.png) |
-| `highway_I10_santamonica_sanbernardino_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_03.png) |
-| `highway_I10_santamonica_sanbernardino_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_04.png) |
-| `highway_I10_santamonica_sanbernardino_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_05.png) |
-| `highway_I10_santamonica_sanbernardino_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_06.png) |
-| `highway_I10_santamonica_sanbernardino_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Highway/highway_I10_santamonica_sanbernardino_07.png) |
-| `ROIs2017_winter_s1_108_p102.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p102.png) |
-| `ROIs2017_winter_s1_108_p214.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p214.png) |
-| `ROIs2017_winter_s1_108_p243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p243.png) |
-| `ROIs2017_winter_s1_108_p244.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p244.png) |
-| `ROIs2017_winter_s1_108_p272.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p272.png) |
-| `ROIs2017_winter_s1_108_p47.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p47.png) |
-| `ROIs2017_winter_s1_108_p531.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p531.png) |
-| `ROIs2017_winter_s1_108_p55.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p55.png) |
-| `ROIs2017_winter_s1_108_p57.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p57.png) |
-| `ROIs2017_winter_s1_108_p615.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p615.png) |
-| `ROIs2017_winter_s1_108_p616.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p616.png) |
-| `ROIs2017_winter_s1_108_p643.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p643.png) |
-| `ROIs2017_winter_s1_108_p669.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p669.png) |
-| `ROIs2017_winter_s1_108_p672.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p672.png) |
-| `ROIs2017_winter_s1_108_p675.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p675.png) |
-| `ROIs2017_winter_s1_108_p676.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p676.png) |
-| `ROIs2017_winter_s1_108_p72.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p72.png) |
-| `ROIs2017_winter_s1_108_p729.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p729.png) |
-| `ROIs2017_winter_s1_108_p737.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p737.png) |
-| `ROIs2017_winter_s1_108_p757.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Sea_Lake/ROIs2017_winter_s1_108_p757.png) |
-| `S1_real_Industrial_Rotterdam_Port_site1.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/S1_real_Industrial_Rotterdam_Port_site1.png) |
-| `S1_real_Industrial_Rotterdam_Port_site2.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/S1_real_Industrial_Rotterdam_Port_site2.png) |
-| `industrial_grid_00_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_01.png) |
-| `industrial_grid_00_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_02.png) |
-| `industrial_grid_00_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_03.png) |
-| `industrial_grid_00_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_04.png) |
-| `industrial_grid_00_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_05.png) |
-| `industrial_grid_00_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_06.png) |
-| `industrial_grid_00_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_07.png) |
-| `industrial_grid_00_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_08.png) |
-| `industrial_grid_00_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_00_09.png) |
-| `industrial_grid_01_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_01.png) |
-| `industrial_grid_01_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_02.png) |
-| `industrial_grid_01_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_03.png) |
-| `industrial_grid_01_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_04.png) |
-| `industrial_grid_01_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_05.png) |
-| `industrial_grid_01_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_06.png) |
-| `industrial_grid_01_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_07.png) |
-| `industrial_grid_01_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_08.png) |
-| `industrial_grid_01_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Industrial/industrial_grid_01_09.png) |
-| `ROIs2017_winter_s1_103_p532.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_103_p532.png) |
-| `ROIs2017_winter_s1_103_p715.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_103_p715.png) |
-| `ROIs2017_winter_s1_104_p178.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p178.png) |
-| `ROIs2017_winter_s1_104_p269.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p269.png) |
-| `ROIs2017_winter_s1_104_p347.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p347.png) |
-| `ROIs2017_winter_s1_104_p408.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p408.png) |
-| `ROIs2017_winter_s1_104_p413.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p413.png) |
-| `ROIs2017_winter_s1_104_p437.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p437.png) |
-| `ROIs2017_winter_s1_104_p439.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p439.png) |
-| `ROIs2017_winter_s1_104_p476.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p476.png) |
-| `ROIs2017_winter_s1_104_p502.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p502.png) |
-| `ROIs2017_winter_s1_104_p593.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p593.png) |
-| `ROIs2017_winter_s1_104_p595.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_104_p595.png) |
-| `ROIs2017_winter_s1_107_p300.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_107_p300.png) |
-| `ROIs2017_winter_s1_107_p302.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_107_p302.png) |
-| `ROIs2017_winter_s1_107_p359.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_107_p359.png) |
-| `ROIs2017_winter_s1_107_p739.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_107_p739.png) |
-| `ROIs2017_winter_s1_108_p184.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_108_p184.png) |
-| `ROIs2017_winter_s1_108_p241.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_108_p241.png) |
-| `ROIs2017_winter_s1_108_p296.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Residential/ROIs2017_winter_s1_108_p296.png) |
-| `ROIs2017_winter_s1_130_p100.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p100.png) |
-| `ROIs2017_winter_s1_130_p102.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p102.png) |
-| `ROIs2017_winter_s1_130_p131.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p131.png) |
-| `ROIs2017_winter_s1_130_p157.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p157.png) |
-| `ROIs2017_winter_s1_130_p158.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p158.png) |
-| `ROIs2017_winter_s1_130_p159.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p159.png) |
-| `ROIs2017_winter_s1_130_p161.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p161.png) |
-| `ROIs2017_winter_s1_130_p187.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p187.png) |
-| `ROIs2017_winter_s1_130_p189.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p189.png) |
-| `ROIs2017_winter_s1_130_p198.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p198.png) |
-| `ROIs2017_winter_s1_130_p286.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p286.png) |
-| `ROIs2017_winter_s1_130_p288.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p288.png) |
-| `ROIs2017_winter_s1_130_p289.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p289.png) |
-| `ROIs2017_winter_s1_130_p316.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p316.png) |
-| `ROIs2017_winter_s1_130_p317.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p317.png) |
-| `ROIs2017_winter_s1_130_p346.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p346.png) |
-| `ROIs2017_winter_s1_130_p347.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p347.png) |
-| `ROIs2017_winter_s1_130_p404.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p404.png) |
-| `ROIs2017_winter_s1_130_p429.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p429.png) |
-| `ROIs2017_winter_s1_130_p430.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover/Desert/ROIs2017_winter_s1_130_p430.png) |
+| `eurosat_Forest_0001.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0001.png) |
+| `eurosat_Forest_0122.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0122.png) |
+| `eurosat_Forest_0243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0243.png) |
+| `eurosat_Forest_0364.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0364.png) |
+| `eurosat_Forest_0486.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0486.png) |
+| `eurosat_Forest_0607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0607.png) |
+| `eurosat_Forest_0728.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0728.png) |
+| `eurosat_Forest_0849.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0849.png) |
+| `eurosat_Forest_0971.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_0971.png) |
+| `eurosat_Forest_1092.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1092.png) |
+| `eurosat_Forest_1213.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1213.png) |
+| `eurosat_Forest_1334.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1334.png) |
+| `eurosat_Forest_1456.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1456.png) |
+| `eurosat_Forest_1577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1577.png) |
+| `eurosat_Forest_1698.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1698.png) |
+| `eurosat_Forest_1819.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1819.png) |
+| `eurosat_Forest_1941.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_1941.png) |
+| `eurosat_Forest_2062.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_2062.png) |
+| `eurosat_Forest_2183.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_2183.png) |
+| `eurosat_Forest_2304.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Forest/eurosat_Forest_2304.png) |
+| `eurosat_River_0001.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0001.png) |
+| `eurosat_River_0122.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0122.png) |
+| `eurosat_River_0243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0243.png) |
+| `eurosat_River_0364.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0364.png) |
+| `eurosat_River_0486.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0486.png) |
+| `eurosat_River_0607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0607.png) |
+| `eurosat_River_0728.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0728.png) |
+| `eurosat_River_0849.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0849.png) |
+| `eurosat_River_0971.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_0971.png) |
+| `eurosat_River_1092.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1092.png) |
+| `eurosat_River_1213.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1213.png) |
+| `eurosat_River_1334.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1334.png) |
+| `eurosat_River_1456.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1456.png) |
+| `eurosat_River_1577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1577.png) |
+| `eurosat_River_1698.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1698.png) |
+| `eurosat_River_1819.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1819.png) |
+| `eurosat_River_1941.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_1941.png) |
+| `eurosat_River_2062.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_2062.png) |
+| `eurosat_River_2183.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_2183.png) |
+| `eurosat_River_2304.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/River/eurosat_River_2304.png) |
+| `eurosat_Highway_0001.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0001.png) |
+| `eurosat_Highway_0122.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0122.png) |
+| `eurosat_Highway_0243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0243.png) |
+| `eurosat_Highway_0364.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0364.png) |
+| `eurosat_Highway_0486.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0486.png) |
+| `eurosat_Highway_0607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0607.png) |
+| `eurosat_Highway_0728.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0728.png) |
+| `eurosat_Highway_0849.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0849.png) |
+| `eurosat_Highway_0971.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_0971.png) |
+| `eurosat_Highway_1092.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1092.png) |
+| `eurosat_Highway_1213.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1213.png) |
+| `eurosat_Highway_1334.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1334.png) |
+| `eurosat_Highway_1456.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1456.png) |
+| `eurosat_Highway_1577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1577.png) |
+| `eurosat_Highway_1698.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1698.png) |
+| `eurosat_Highway_1819.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1819.png) |
+| `eurosat_Highway_1941.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_1941.png) |
+| `eurosat_Highway_2062.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_2062.png) |
+| `eurosat_Highway_2183.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_2183.png) |
+| `eurosat_Highway_2304.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Highway/eurosat_Highway_2304.png) |
+| `eurosat_Sea_Lake_0001.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0001.png) |
+| `eurosat_Sea_Lake_0122.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0122.png) |
+| `eurosat_Sea_Lake_0243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0243.png) |
+| `eurosat_Sea_Lake_0364.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0364.png) |
+| `eurosat_Sea_Lake_0486.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0486.png) |
+| `eurosat_Sea_Lake_0607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0607.png) |
+| `eurosat_Sea_Lake_0728.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0728.png) |
+| `eurosat_Sea_Lake_0849.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0849.png) |
+| `eurosat_Sea_Lake_0971.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_0971.png) |
+| `eurosat_Sea_Lake_1092.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1092.png) |
+| `eurosat_Sea_Lake_1213.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1213.png) |
+| `eurosat_Sea_Lake_1334.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1334.png) |
+| `eurosat_Sea_Lake_1456.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1456.png) |
+| `eurosat_Sea_Lake_1577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1577.png) |
+| `eurosat_Sea_Lake_1698.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1698.png) |
+| `eurosat_Sea_Lake_1819.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1819.png) |
+| `eurosat_Sea_Lake_1941.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_1941.png) |
+| `eurosat_Sea_Lake_2062.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_2062.png) |
+| `eurosat_Sea_Lake_2183.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_2183.png) |
+| `eurosat_Sea_Lake_2304.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Sea_Lake/eurosat_Sea_Lake_2304.png) |
+| `eurosat_Industrial_0001.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0001.png) |
+| `eurosat_Industrial_0122.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0122.png) |
+| `eurosat_Industrial_0243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0243.png) |
+| `eurosat_Industrial_0364.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0364.png) |
+| `eurosat_Industrial_0486.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0486.png) |
+| `eurosat_Industrial_0607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0607.png) |
+| `eurosat_Industrial_0728.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0728.png) |
+| `eurosat_Industrial_0849.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0849.png) |
+| `eurosat_Industrial_0971.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_0971.png) |
+| `eurosat_Industrial_1092.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1092.png) |
+| `eurosat_Industrial_1213.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1213.png) |
+| `eurosat_Industrial_1334.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1334.png) |
+| `eurosat_Industrial_1456.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1456.png) |
+| `eurosat_Industrial_1577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1577.png) |
+| `eurosat_Industrial_1698.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1698.png) |
+| `eurosat_Industrial_1819.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1819.png) |
+| `eurosat_Industrial_1941.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_1941.png) |
+| `eurosat_Industrial_2062.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_2062.png) |
+| `eurosat_Industrial_2183.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_2183.png) |
+| `eurosat_Industrial_2304.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Industrial/eurosat_Industrial_2304.png) |
+| `eurosat_Residential_0001.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0001.png) |
+| `eurosat_Residential_0122.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0122.png) |
+| `eurosat_Residential_0243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0243.png) |
+| `eurosat_Residential_0364.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0364.png) |
+| `eurosat_Residential_0486.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0486.png) |
+| `eurosat_Residential_0607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0607.png) |
+| `eurosat_Residential_0728.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0728.png) |
+| `eurosat_Residential_0849.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0849.png) |
+| `eurosat_Residential_0971.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_0971.png) |
+| `eurosat_Residential_1092.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1092.png) |
+| `eurosat_Residential_1213.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1213.png) |
+| `eurosat_Residential_1334.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1334.png) |
+| `eurosat_Residential_1456.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1456.png) |
+| `eurosat_Residential_1577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1577.png) |
+| `eurosat_Residential_1698.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1698.png) |
+| `eurosat_Residential_1819.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1819.png) |
+| `eurosat_Residential_1941.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_1941.png) |
+| `eurosat_Residential_2062.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_2062.png) |
+| `eurosat_Residential_2183.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_2183.png) |
+| `eurosat_Residential_2304.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_optical/Residential/eurosat_Residential_2304.png) |
+
+## land_cover_sar  — 140 images
+
+Land-cover tiles for the seven classes the model predicts — **SAR (radar)** imagery
+
+**Modality:** SAR — Sentinel-1 C-band, VV/VH, pseudo-RGB
+
+**Source:** SEN12MS and ESA Copernicus Sentinel-1  **Licence:** CC BY 4.0 / Copernicus open licence
+
+**How to use:** Classify & Explain panel. Upload one image to get a class, a confidence and a Grad-CAM overlay. These are what the dual-branch model's SAR branch was trained on.
+
+| image | download |
+|---|---|
+| `ROIs2017_winter_s1_103_p104.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p104.png) |
+| `ROIs2017_winter_s1_103_p132.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p132.png) |
+| `ROIs2017_winter_s1_103_p153.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p153.png) |
+| `ROIs2017_winter_s1_103_p157.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p157.png) |
+| `ROIs2017_winter_s1_103_p37.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p37.png) |
+| `ROIs2017_winter_s1_103_p536.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p536.png) |
+| `ROIs2017_winter_s1_103_p567.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p567.png) |
+| `ROIs2017_winter_s1_103_p626.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p626.png) |
+| `ROIs2017_winter_s1_103_p627.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p627.png) |
+| `ROIs2017_winter_s1_103_p654.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p654.png) |
+| `ROIs2017_winter_s1_103_p68.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p68.png) |
+| `ROIs2017_winter_s1_103_p771.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p771.png) |
+| `ROIs2017_winter_s1_103_p839.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p839.png) |
+| `ROIs2017_winter_s1_103_p94.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p94.png) |
+| `ROIs2017_winter_s1_103_p97.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_103_p97.png) |
+| `ROIs2017_winter_s1_107_p347.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_107_p347.png) |
+| `ROIs2017_winter_s1_107_p577.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_107_p577.png) |
+| `ROIs2017_winter_s1_107_p601.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_107_p601.png) |
+| `ROIs2017_winter_s1_107_p606.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_107_p606.png) |
+| `ROIs2017_winter_s1_107_p607.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Forest/ROIs2017_winter_s1_107_p607.png) |
+| `S1_real_River_Rhine_Cologne_site1.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/S1_real_River_Rhine_Cologne_site1.png) |
+| `river_bonn_to_cologne_south_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_00.png) |
+| `river_bonn_to_cologne_south_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_01.png) |
+| `river_bonn_to_cologne_south_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_02.png) |
+| `river_bonn_to_cologne_south_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_03.png) |
+| `river_bonn_to_cologne_south_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_04.png) |
+| `river_bonn_to_cologne_south_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_05.png) |
+| `river_bonn_to_cologne_south_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_06.png) |
+| `river_bonn_to_cologne_south_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_07.png) |
+| `river_bonn_to_cologne_south_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_08.png) |
+| `river_bonn_to_cologne_south_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_09.png) |
+| `river_bonn_to_cologne_south_10.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_10.png) |
+| `river_bonn_to_cologne_south_11.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_11.png) |
+| `river_bonn_to_cologne_south_12.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_12.png) |
+| `river_bonn_to_cologne_south_13.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_bonn_to_cologne_south_13.png) |
+| `river_cologne_center_to_cologne_north_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_cologne_center_to_cologne_north_00.png) |
+| `river_cologne_center_to_cologne_north_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_cologne_center_to_cologne_north_01.png) |
+| `river_cologne_center_to_cologne_north_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_cologne_center_to_cologne_north_02.png) |
+| `river_cologne_center_to_cologne_north_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_cologne_center_to_cologne_north_03.png) |
+| `river_cologne_center_to_cologne_north_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/River/river_cologne_center_to_cologne_north_04.png) |
+| `S1_real_Highway_LA_JudgeHarryPregersonInterchange_tight.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/S1_real_Highway_LA_JudgeHarryPregersonInterchange_tight.png) |
+| `S1_real_Highway_LA_JudgeHarryPregersonInterchange_wide.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/S1_real_Highway_LA_JudgeHarryPregersonInterchange_wide.png) |
+| `highway_I105_lax_norwalk_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_00.png) |
+| `highway_I105_lax_norwalk_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_01.png) |
+| `highway_I105_lax_norwalk_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_02.png) |
+| `highway_I105_lax_norwalk_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_03.png) |
+| `highway_I105_lax_norwalk_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_04.png) |
+| `highway_I105_lax_norwalk_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_05.png) |
+| `highway_I105_lax_norwalk_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_06.png) |
+| `highway_I105_lax_norwalk_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_07.png) |
+| `highway_I105_lax_norwalk_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_08.png) |
+| `highway_I105_lax_norwalk_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I105_lax_norwalk_09.png) |
+| `highway_I10_santamonica_sanbernardino_00.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_00.png) |
+| `highway_I10_santamonica_sanbernardino_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_01.png) |
+| `highway_I10_santamonica_sanbernardino_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_02.png) |
+| `highway_I10_santamonica_sanbernardino_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_03.png) |
+| `highway_I10_santamonica_sanbernardino_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_04.png) |
+| `highway_I10_santamonica_sanbernardino_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_05.png) |
+| `highway_I10_santamonica_sanbernardino_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_06.png) |
+| `highway_I10_santamonica_sanbernardino_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Highway/highway_I10_santamonica_sanbernardino_07.png) |
+| `ROIs2017_winter_s1_108_p102.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p102.png) |
+| `ROIs2017_winter_s1_108_p214.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p214.png) |
+| `ROIs2017_winter_s1_108_p243.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p243.png) |
+| `ROIs2017_winter_s1_108_p244.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p244.png) |
+| `ROIs2017_winter_s1_108_p272.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p272.png) |
+| `ROIs2017_winter_s1_108_p47.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p47.png) |
+| `ROIs2017_winter_s1_108_p531.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p531.png) |
+| `ROIs2017_winter_s1_108_p55.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p55.png) |
+| `ROIs2017_winter_s1_108_p57.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p57.png) |
+| `ROIs2017_winter_s1_108_p615.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p615.png) |
+| `ROIs2017_winter_s1_108_p616.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p616.png) |
+| `ROIs2017_winter_s1_108_p643.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p643.png) |
+| `ROIs2017_winter_s1_108_p669.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p669.png) |
+| `ROIs2017_winter_s1_108_p672.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p672.png) |
+| `ROIs2017_winter_s1_108_p675.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p675.png) |
+| `ROIs2017_winter_s1_108_p676.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p676.png) |
+| `ROIs2017_winter_s1_108_p72.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p72.png) |
+| `ROIs2017_winter_s1_108_p729.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p729.png) |
+| `ROIs2017_winter_s1_108_p737.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p737.png) |
+| `ROIs2017_winter_s1_108_p757.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Sea_Lake/ROIs2017_winter_s1_108_p757.png) |
+| `S1_real_Industrial_Rotterdam_Port_site1.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/S1_real_Industrial_Rotterdam_Port_site1.png) |
+| `S1_real_Industrial_Rotterdam_Port_site2.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/S1_real_Industrial_Rotterdam_Port_site2.png) |
+| `industrial_grid_00_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_01.png) |
+| `industrial_grid_00_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_02.png) |
+| `industrial_grid_00_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_03.png) |
+| `industrial_grid_00_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_04.png) |
+| `industrial_grid_00_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_05.png) |
+| `industrial_grid_00_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_06.png) |
+| `industrial_grid_00_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_07.png) |
+| `industrial_grid_00_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_08.png) |
+| `industrial_grid_00_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_00_09.png) |
+| `industrial_grid_01_01.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_01.png) |
+| `industrial_grid_01_02.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_02.png) |
+| `industrial_grid_01_03.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_03.png) |
+| `industrial_grid_01_04.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_04.png) |
+| `industrial_grid_01_05.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_05.png) |
+| `industrial_grid_01_06.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_06.png) |
+| `industrial_grid_01_07.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_07.png) |
+| `industrial_grid_01_08.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_08.png) |
+| `industrial_grid_01_09.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Industrial/industrial_grid_01_09.png) |
+| `ROIs2017_winter_s1_103_p532.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_103_p532.png) |
+| `ROIs2017_winter_s1_103_p715.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_103_p715.png) |
+| `ROIs2017_winter_s1_104_p178.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p178.png) |
+| `ROIs2017_winter_s1_104_p269.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p269.png) |
+| `ROIs2017_winter_s1_104_p347.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p347.png) |
+| `ROIs2017_winter_s1_104_p408.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p408.png) |
+| `ROIs2017_winter_s1_104_p413.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p413.png) |
+| `ROIs2017_winter_s1_104_p437.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p437.png) |
+| `ROIs2017_winter_s1_104_p439.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p439.png) |
+| `ROIs2017_winter_s1_104_p476.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p476.png) |
+| `ROIs2017_winter_s1_104_p502.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p502.png) |
+| `ROIs2017_winter_s1_104_p593.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p593.png) |
+| `ROIs2017_winter_s1_104_p595.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_104_p595.png) |
+| `ROIs2017_winter_s1_107_p300.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_107_p300.png) |
+| `ROIs2017_winter_s1_107_p302.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_107_p302.png) |
+| `ROIs2017_winter_s1_107_p359.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_107_p359.png) |
+| `ROIs2017_winter_s1_107_p739.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_107_p739.png) |
+| `ROIs2017_winter_s1_108_p184.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_108_p184.png) |
+| `ROIs2017_winter_s1_108_p241.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_108_p241.png) |
+| `ROIs2017_winter_s1_108_p296.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Residential/ROIs2017_winter_s1_108_p296.png) |
+| `ROIs2017_winter_s1_130_p100.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p100.png) |
+| `ROIs2017_winter_s1_130_p102.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p102.png) |
+| `ROIs2017_winter_s1_130_p131.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p131.png) |
+| `ROIs2017_winter_s1_130_p157.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p157.png) |
+| `ROIs2017_winter_s1_130_p158.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p158.png) |
+| `ROIs2017_winter_s1_130_p159.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p159.png) |
+| `ROIs2017_winter_s1_130_p161.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p161.png) |
+| `ROIs2017_winter_s1_130_p187.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p187.png) |
+| `ROIs2017_winter_s1_130_p189.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p189.png) |
+| `ROIs2017_winter_s1_130_p198.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p198.png) |
+| `ROIs2017_winter_s1_130_p286.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p286.png) |
+| `ROIs2017_winter_s1_130_p288.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p288.png) |
+| `ROIs2017_winter_s1_130_p289.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p289.png) |
+| `ROIs2017_winter_s1_130_p316.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p316.png) |
+| `ROIs2017_winter_s1_130_p317.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p317.png) |
+| `ROIs2017_winter_s1_130_p346.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p346.png) |
+| `ROIs2017_winter_s1_130_p347.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p347.png) |
+| `ROIs2017_winter_s1_130_p404.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p404.png) |
+| `ROIs2017_winter_s1_130_p429.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p429.png) |
+| `ROIs2017_winter_s1_130_p430.png` | [download](https://raw.githubusercontent.com/ASHWIN-32005/sarvision/main/sample_images/land_cover_sar/Desert/ROIs2017_winter_s1_130_p430.png) |
 
 ---
 
-**530 images linked.** Full provenance for every image set, including ones not redistributed here, is in `IMAGE_INDEX.md`.
+**650 images linked.** Full provenance for every image set, including ones not redistributed here, is in `IMAGE_INDEX.md`.
 

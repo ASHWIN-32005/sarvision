@@ -303,3 +303,58 @@ WHAT THIS MEANS
 RESULT: reported, not asserted.
 [exit 0]
 
+
+==============================================================
+verify/v9_modality.py 
+==============================================================
+
+[1] What is in sample_images/, by modality
+
+  set                          modality     n  source
+  ----------------------------------------------------------------
+  flood_sar_pakistan2022       SAR        300  Kuro Siwo (MIT)
+  land_cover_sar               SAR        140  SEN12MS + Copernicus (CC BY 4.0)
+  flood_photos_aider           optical     90  AIDER (CC BY 4.0)
+  land_cover_optical           optical    120  EuroSAT (MIT)
+  ----------------------------------------------------------------
+  TOTAL SAR                               440
+  TOTAL optical                           210
+
+  PASS -- both modalities are represented (440 SAR, 210 optical).
+
+[2] Optical class coverage
+
+  classes with optical samples (6): Forest, Highway, Industrial, Residential, River, Sea_Lake
+  Desert is absent by design: EuroSAT has no Desert class, and the
+  project's only optical Desert images are RESISC45, which is
+  research-use-only and is not redistributed (see ATTRIBUTION.md).
+  PASS -- RESISC45 images in this folder: 0
+
+[3] Does the deployed model classify the optical tiles?
+
+  model:   sar_resnet50_dual_clean.keras
+  classes: ['Forest', 'Desert', 'Highway', 'Residential', 'River', 'Sea/Lake', 'Industrial']
+
+  class            n   correct  mean conf
+  ------------------------------------------
+  Forest          20    100.0%     100.0%
+  Highway         20    100.0%      99.3%
+  Industrial      20    100.0%      99.9%
+  Residential     20    100.0%      99.9%
+  River           20    100.0%      98.9%
+  Sea_Lake        20    100.0%     100.0%
+  ------------------------------------------
+  OVERALL        120    100.0%
+
+  These tiles come from the HELD-OUT validation split
+  (data/val_optical), so this is not a score on training data.
+
+  PASS -- the dual-modality model reads optical imagery (100.0% on 120 held-out tiles).
+
+====================================================================
+  Caveat that belongs with this result: the model works on both
+  modalities because it was TRAINED on both -- it is not
+  sensor-invariant. verify/v8_cross_source.py shows several classes
+  collapsing on a source the model never saw.
+====================================================================
+[exit 0]

@@ -21,6 +21,7 @@ Then open http://127.0.0.1:5000 in a browser.
 
 from __future__ import annotations
 
+import os
 import base64
 import io
 import logging
@@ -665,4 +666,12 @@ if __name__ == "__main__":
             "GROQ_API_KEY is not set — the chatbot will report a configuration "
             "error until a valid key is added to your local .env file."
         )
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    # macOS claims port 5000 for AirPlay Receiver and answers requests to it
+    # with HTTP 403, which looks exactly like the app refusing you. Allow an
+    # override so there is nothing to fight:  PORT=5001 python app.py
+    _port = int(os.environ.get("PORT", "5000"))
+    print(f"\n  SARVision running at http://127.0.0.1:{_port}")
+    if _port == 5000:
+        print("  (if you get HTTP 403, macOS AirPlay Receiver has this port \u2014")
+        print("   restart with:  PORT=5001 python app.py )\n")
+    app.run(host="127.0.0.1", port=_port, debug=True)

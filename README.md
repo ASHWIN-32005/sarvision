@@ -677,14 +677,17 @@ excludes it.
 ## Sample images — download and try it
 
 Direct download links for every bundled image, with its source dataset and
-licence, are in **[SAMPLE_IMAGES.md](SAMPLE_IMAGES.md)** — 530 images you can
+licence, are in **[SAMPLE_IMAGES.md](SAMPLE_IMAGES.md)** — 650 images you can
 download one at a time and upload to the app without cloning anything.
 
 | set | images | use it in | source |
 |---|---:|---|---|
 | `sample_images/flood_sar_pakistan2022/` | 300 | Flood Extent, **Satellite (SAR)** mode | Kuro Siwo (MIT) |
 | `sample_images/flood_photos_aider/` | 90 | Flood Extent, **Photograph** mode | AIDER (CC BY 4.0) |
-| `sample_images/land_cover/` | 140 | Classify & Explain | SEN12MS + Copernicus |
+| `sample_images/land_cover_sar/` | 140 | Classify & Explain | SEN12MS + Copernicus |
+| `sample_images/land_cover_optical/` | 120 | Classify & Explain | EuroSAT (MIT) |
+
+**SAR or optical?** Both — 440 SAR images and 210 optical, and the deployed model is trained on both. Which folder is which sensor, how the SAR pseudo-RGB channels are built, measured per-class accuracy on the bundled optical tiles, and the two limitations of the dual-modality claim are all in **[MODALITY.md](MODALITY.md)**.
 
 Provenance for **every** image this project uses — including sets not
 redistributed here — is in **[IMAGE_INDEX.md](IMAGE_INDEX.md)**. Licences and
