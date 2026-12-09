@@ -1,0 +1,4106 @@
+[
+ {
+  "stem": "pakistan2022_0415bf64",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06abefaf",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_063f35c6",
+  "annotated_flood_pct": 88.05205676020408,
+  "annotated_water_pct": 1.0901626275510203,
+  "measured_flood_pct": 40.75,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 40.75,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_012e280a",
+  "annotated_flood_pct": 75.72943239795919,
+  "annotated_water_pct": 12.248883928571429,
+  "measured_flood_pct": 12.85,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 12.85,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01ce82e6",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0225d1e8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_03dc2b6a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 10.46,
+  "measured_water_before_pct": 17.75,
+  "measured_water_after_pct": 11.56,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04978bd0",
+  "annotated_flood_pct": 0.13552295918367346,
+  "annotated_water_pct": 30.80955038265306,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0567b663",
+  "annotated_flood_pct": 6.646603954081633,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_03da8431",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0dc2f084",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.32,
+  "measured_water_before_pct": 10.59,
+  "measured_water_after_pct": 3.92,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03fd6541",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.39,
+  "measured_water_before_pct": 7.51,
+  "measured_water_after_pct": 2.86,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_06786fd5",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b8a27a6",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0c3e46f7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.55,
+  "measured_water_before_pct": 0.74,
+  "measured_water_after_pct": 2.75,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_060dd7f8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 12.55,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 12.55,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_044c49d0",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00338047",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0098ed01",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 5.92,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0cf3f425",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.91,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.91,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a5e5e67",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0845e07f",
+  "annotated_flood_pct": 20.792809311224488,
+  "annotated_water_pct": 4.231106505102041,
+  "measured_flood_pct": 7.07,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 7.07,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c075550",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_09c9aa58",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.96,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.96,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a172756",
+  "annotated_flood_pct": 37.81887755102041,
+  "annotated_water_pct": 3.42594068877551,
+  "measured_flood_pct": 16.64,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 16.64,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0cbf1009",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 26.65,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 26.65,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_087d2322",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.48,
+  "measured_water_before_pct": 1.0,
+  "measured_water_after_pct": 1.45,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_090b9036",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.31,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.31,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00b01847",
+  "annotated_flood_pct": 83.04368622448979,
+  "annotated_water_pct": 1.4150191326530612,
+  "measured_flood_pct": 56.17,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 56.17,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05f588fa",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 7.3,
+  "measured_water_before_pct": 0.59,
+  "measured_water_after_pct": 7.89,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d09fd3e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07e7eb01",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 25.96,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 25.96,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b091709",
+  "annotated_flood_pct": 79.43439094387755,
+  "annotated_water_pct": 0.9167729591836735,
+  "measured_flood_pct": 18.63,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 18.63,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d998c03",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0ab3f00c",
+  "annotated_flood_pct": 92.94682716836735,
+  "annotated_water_pct": 5.1040338010204085,
+  "measured_flood_pct": 74.92,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 74.92,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0582f8b8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.91,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.91,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bef60a5",
+  "annotated_flood_pct": 0.9865274234693877,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0533532e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.18,
+  "measured_water_before_pct": 1.45,
+  "measured_water_after_pct": 1.48,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0afed23f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05482eed",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 6.93,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 6.93,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08bc08e3",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_03b055b8",
+  "annotated_flood_pct": 84.68391262755102,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 31.59,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 31.59,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_02d789af",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0ad6e587",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08074621",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.71,
+  "measured_water_before_pct": 3.13,
+  "measured_water_after_pct": 3.74,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_00535124",
+  "annotated_flood_pct": 9.460698341836734,
+  "annotated_water_pct": 0.27303890306122447,
+  "measured_flood_pct": 1.66,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.66,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bffde8f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.67,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.67,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00b0ebdf",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.77,
+  "measured_water_before_pct": 1.85,
+  "measured_water_after_pct": 0.77,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06e49b13",
+  "annotated_flood_pct": 10.670440051020408,
+  "annotated_water_pct": 0.3168845663265306,
+  "measured_flood_pct": 1.15,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.15,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_063e482b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_011e966e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b4c8577",
+  "annotated_flood_pct": 83.82095025510205,
+  "annotated_water_pct": 0.9187659438775511,
+  "measured_flood_pct": 51.68,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 51.68,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0512454b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00ae14ae",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06cc5df8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_023368b6",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_025934f2",
+  "annotated_flood_pct": 82.07708864795919,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 13.66,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 13.66,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0284d2d9",
+  "annotated_flood_pct": 29.3765943877551,
+  "annotated_water_pct": 6.146364795918367,
+  "measured_flood_pct": 16.02,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 16.02,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0600ad65",
+  "annotated_flood_pct": 1.7279177295918366,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0bef304c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_017fcc7a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.78,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.78,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_09c78fe0",
+  "annotated_flood_pct": 56.538982780612244,
+  "annotated_water_pct": 2.4174904336734695,
+  "measured_flood_pct": 33.66,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 33.66,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b6a1cf0",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d55e2e1",
+  "annotated_flood_pct": 6.572863520408164,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.3,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.3,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01102e3e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05521606",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.99,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.99,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0bbb48c3",
+  "annotated_flood_pct": 9.956951530612244,
+  "annotated_water_pct": 14.823820153061224,
+  "measured_flood_pct": 7.22,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 7.22,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_03c5c528",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_06e2c72e",
+  "annotated_flood_pct": 15.696747448979592,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 17.26,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 17.26,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08e6678c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_097ec296",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0316767c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.19,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.19,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0a675e27",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.92,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.92,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c89fca2",
+  "annotated_flood_pct": 2.6247608418367347,
+  "annotated_water_pct": 2.3198341836734695,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_078af762",
+  "annotated_flood_pct": 1.9252232142857142,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.73,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.73,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a9ac71d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bee91e5",
+  "annotated_flood_pct": 28.358179209183675,
+  "annotated_water_pct": 37.62755102040816,
+  "measured_flood_pct": 19.23,
+  "measured_water_before_pct": 19.59,
+  "measured_water_after_pct": 27.93,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_00bc6e32",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03b3ebac",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.78,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.78,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d4d9861",
+  "annotated_flood_pct": 28.912228954081634,
+  "annotated_water_pct": 4.557955994897959,
+  "measured_flood_pct": 20.62,
+  "measured_water_before_pct": 2.36,
+  "measured_water_after_pct": 22.41,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_065be0a9",
+  "annotated_flood_pct": 94.58705357142857,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 21.58,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 21.58,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d85e470",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.46,
+  "measured_water_before_pct": 5.55,
+  "measured_water_after_pct": 5.83,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0cfc4aa9",
+  "annotated_flood_pct": 0.8091517857142857,
+  "annotated_water_pct": 0.3288424744897959,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b4aa086",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0017ecf7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a0feda3",
+  "annotated_flood_pct": 8.368542729591837,
+  "annotated_water_pct": 7.320232780612245,
+  "measured_flood_pct": 1.52,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.52,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_010e9ed6",
+  "annotated_flood_pct": 0.5161830357142857,
+  "annotated_water_pct": 2.782206632653061,
+  "measured_flood_pct": 0.68,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.68,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01c0864f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a2564ca",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06ff6f12",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d7b7357",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_003820ec",
+  "annotated_flood_pct": 7.694913903061225,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_09728a8b",
+  "annotated_flood_pct": 5.46077806122449,
+  "annotated_water_pct": 1.9391741071428572,
+  "measured_flood_pct": 1.2,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.2,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0bda4235",
+  "annotated_flood_pct": 46.18941326530612,
+  "annotated_water_pct": 4.083625637755102,
+  "measured_flood_pct": 35.44,
+  "measured_water_before_pct": 0.85,
+  "measured_water_after_pct": 36.19,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b5fba1f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a74c47b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.52,
+  "measured_water_before_pct": 2.33,
+  "measured_water_after_pct": 2.59,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_031df512",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 9.02,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 9.02,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06e7c76c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bf0a735",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05406d6f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.32,
+  "measured_water_before_pct": 1.06,
+  "measured_water_after_pct": 1.3,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bcc3c9e",
+  "annotated_flood_pct": 7.507573341836735,
+  "annotated_water_pct": 0.9745695153061225,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_02e97311",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.28,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.28,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_02204728",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.51,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.51,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0db24f05",
+  "annotated_flood_pct": 2.6885363520408165,
+  "annotated_water_pct": 1.0662468112244898,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_016d36a6",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.66,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.66,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_069fe306",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.03,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.03,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c6ece82",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.06,
+  "measured_water_before_pct": 2.27,
+  "measured_water_after_pct": 7.31,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0cb8e43d",
+  "annotated_flood_pct": 84.82142857142857,
+  "annotated_water_pct": 7.71484375,
+  "measured_flood_pct": 9.8,
+  "measured_water_before_pct": 2.35,
+  "measured_water_after_pct": 9.8,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d5117de",
+  "annotated_flood_pct": 23.058832908163264,
+  "annotated_water_pct": 3.7627551020408165,
+  "measured_flood_pct": 8.97,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 8.97,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01e598f7",
+  "annotated_flood_pct": 13.709741709183673,
+  "annotated_water_pct": 12.51594387755102,
+  "measured_flood_pct": 2.8,
+  "measured_water_before_pct": 3.02,
+  "measured_water_after_pct": 3.03,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06f9b3df",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.62,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.62,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06e9a039",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_091ec7ad",
+  "annotated_flood_pct": 15.81234056122449,
+  "annotated_water_pct": 1.9989636479591837,
+  "measured_flood_pct": 11.55,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 11.55,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0002e0ce",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.2,
+  "measured_water_before_pct": 1.33,
+  "measured_water_after_pct": 6.52,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0375b1cb",
+  "annotated_flood_pct": 31.361607142857142,
+  "annotated_water_pct": 0.19730548469387754,
+  "measured_flood_pct": 3.34,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.34,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0ac00701",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06e35191",
+  "annotated_flood_pct": 51.22767857142857,
+  "annotated_water_pct": 33.99633290816327,
+  "measured_flood_pct": 59.59,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 59.59,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0391e65d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 17.14,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 17.14,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_051505b7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0436eb13",
+  "annotated_flood_pct": 51.0383450255102,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 24.14,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 24.14,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d7f6336",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 20.17,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 20.17,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_052a64a9",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.75,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.75,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0665a7c5",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c67a9c7",
+  "annotated_flood_pct": 0.30691964285714285,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0a0804e0",
+  "annotated_flood_pct": 0.9626116071428571,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04568a47",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.44,
+  "measured_water_before_pct": 2.07,
+  "measured_water_after_pct": 1.54,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_055887b4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.73,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.73,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0518996c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_02709ebc",
+  "annotated_flood_pct": 8.66749043367347,
+  "annotated_water_pct": 91.33051658163265,
+  "measured_flood_pct": 5.83,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.83,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08389b68",
+  "annotated_flood_pct": 3.125,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04097764",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c44ee9d",
+  "annotated_flood_pct": 39.847735969387756,
+  "annotated_water_pct": 4.561941964285714,
+  "measured_flood_pct": 10.23,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 10.23,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bb204a1",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0299c19f",
+  "annotated_flood_pct": 21.542171556122447,
+  "annotated_water_pct": 24.537627551020407,
+  "measured_flood_pct": 15.18,
+  "measured_water_before_pct": 7.04,
+  "measured_water_after_pct": 22.21,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d1fe7a3",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.23,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.23,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d57305f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b44b9ba",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0cf30adb",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.85,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.85,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_04673908",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 7.36,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 7.36,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0cbb1316",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.87,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.87,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_02c0b7e2",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.24,
+  "measured_water_before_pct": 0.95,
+  "measured_water_after_pct": 1.15,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06bbe4dc",
+  "annotated_flood_pct": 94.94180484693878,
+  "annotated_water_pct": 0.6178252551020408,
+  "measured_flood_pct": 41.87,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 41.87,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0597b901",
+  "annotated_flood_pct": 40.4655612244898,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 28.7,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 28.7,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05095b4f",
+  "annotated_flood_pct": 7.138871173469388,
+  "annotated_water_pct": 0.11957908163265306,
+  "measured_flood_pct": 0.65,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.65,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0363e7ea",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0bf94788",
+  "annotated_flood_pct": 9.925063775510203,
+  "annotated_water_pct": 25.886878188775512,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01179152",
+  "annotated_flood_pct": 0.1753826530612245,
+  "annotated_water_pct": 1.3113839285714286,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_07a439cc",
+  "annotated_flood_pct": 93.19595025510205,
+  "annotated_water_pct": 0.1873405612244898,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b800887",
+  "annotated_flood_pct": 15.13671875,
+  "annotated_water_pct": 43.36136798469388,
+  "measured_flood_pct": 21.73,
+  "measured_water_before_pct": 10.12,
+  "measured_water_after_pct": 25.85,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0be3e49c",
+  "annotated_flood_pct": 4.5639349489795915,
+  "annotated_water_pct": 41.54376594387755,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_02562bda",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0917cbd9",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 10.52,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 10.52,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_064d528d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0621de36",
+  "annotated_flood_pct": 0.24513711734693877,
+  "annotated_water_pct": 25.24513711734694,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 11.42,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_067a8055",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 19.9,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 19.9,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01fe547c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00bc682c",
+  "annotated_flood_pct": 7.736766581632653,
+  "annotated_water_pct": 1.1180644132653061,
+  "measured_flood_pct": 1.37,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.37,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c539ceb",
+  "annotated_flood_pct": 8.21109693877551,
+  "annotated_water_pct": 3.587372448979592,
+  "measured_flood_pct": 6.69,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 6.69,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bf39a0d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04506f2d",
+  "annotated_flood_pct": 0.10961415816326531,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0cffa60c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.51,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.51,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_091524a3",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_075e4e1e",
+  "annotated_flood_pct": 25.854990433673468,
+  "annotated_water_pct": 39.361447704081634,
+  "measured_flood_pct": 20.91,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 20.91,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0625570c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 3.511639030612245,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_03552de6",
+  "annotated_flood_pct": 47.359295280612244,
+  "annotated_water_pct": 3.2605229591836733,
+  "measured_flood_pct": 22.09,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 22.09,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05185436",
+  "annotated_flood_pct": 14.81983418367347,
+  "annotated_water_pct": 10.379464285714286,
+  "measured_flood_pct": 9.55,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 9.55,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05a1a367",
+  "annotated_flood_pct": 36.88416772959184,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 12.46,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 12.46,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0764c04f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05f97a97",
+  "annotated_flood_pct": 40.84622130102041,
+  "annotated_water_pct": 58.09550382653061,
+  "measured_flood_pct": 61.74,
+  "measured_water_before_pct": 1.94,
+  "measured_water_after_pct": 62.73,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_07b67fd4",
+  "annotated_flood_pct": 0.09964923469387756,
+  "annotated_water_pct": 0.5301339285714286,
+  "measured_flood_pct": 3.13,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.13,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0be8d960",
+  "annotated_flood_pct": 40.14469068877551,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 13.23,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 13.23,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0201d8c6",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_081bc7e7",
+  "annotated_flood_pct": 3.2386001275510203,
+  "annotated_water_pct": 1.2097417091836735,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0583842b",
+  "annotated_flood_pct": 15.423708545918368,
+  "annotated_water_pct": 53.63520408163265,
+  "measured_flood_pct": 2.46,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.46,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d10d633",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00889c78",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.58,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.58,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00c0a910",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0c3c474e",
+  "annotated_flood_pct": 71.84111926020408,
+  "annotated_water_pct": 18.574617346938776,
+  "measured_flood_pct": 12.13,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 12.13,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0da732c4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.37,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.37,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0446ee16",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.74,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.74,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05a88f42",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b532ca8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.51,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_02b4b091",
+  "annotated_flood_pct": 89.39732142857143,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 50.75,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 50.75,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04fde910",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 8.71,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 8.71,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01a09d4a",
+  "annotated_flood_pct": 12.773038903061224,
+  "annotated_water_pct": 1.1838329081632653,
+  "measured_flood_pct": 3.57,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.57,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_040bd22f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00c4e480",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d2e71ab",
+  "annotated_flood_pct": 31.758211096938776,
+  "annotated_water_pct": 2.3537149234693877,
+  "measured_flood_pct": 4.72,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.72,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08fbb379",
+  "annotated_flood_pct": 14.97329400510204,
+  "annotated_water_pct": 4.69547193877551,
+  "measured_flood_pct": 3.33,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.33,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0aad3afb",
+  "annotated_flood_pct": 19.688695790816325,
+  "annotated_water_pct": 0.6955516581632653,
+  "measured_flood_pct": 3.44,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.44,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_055b2f00",
+  "annotated_flood_pct": 96.39469068877551,
+  "annotated_water_pct": 1.3392857142857142,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_09e63575",
+  "annotated_flood_pct": 35.90561224489796,
+  "annotated_water_pct": 0.3687021683673469,
+  "measured_flood_pct": 11.73,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 11.73,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03fe409d",
+  "annotated_flood_pct": 43.52080676020408,
+  "annotated_water_pct": 0.1873405612244898,
+  "measured_flood_pct": 14.24,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 14.24,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_07177553",
+  "annotated_flood_pct": 17.376833545918366,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.08,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.08,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_031aae97",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_02532ff7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0608802e",
+  "annotated_flood_pct": 44.20639349489796,
+  "annotated_water_pct": 41.45208864795919,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01185303",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 6.96,
+  "measured_water_after_pct": 0.66,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c6e8ec7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0087e5ea",
+  "annotated_flood_pct": 24.386160714285715,
+  "annotated_water_pct": 9.26937181122449,
+  "measured_flood_pct": 2.38,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.38,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_083855f1",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_092a9d78",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.59,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.59,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c6d758b",
+  "annotated_flood_pct": 94.64285714285714,
+  "annotated_water_pct": 1.6163105867346939,
+  "measured_flood_pct": 38.54,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 38.54,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0dba00fa",
+  "annotated_flood_pct": 0.5620216836734694,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03b058a5",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b65d484",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00f06eb0",
+  "annotated_flood_pct": 0.665656887755102,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d7c9448",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08593f27",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.94,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.94,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d2172f6",
+  "annotated_flood_pct": 58.18319515306123,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.92,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.92,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0c0f9ff8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07b3e280",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_072a630c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.15,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.15,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03a82172",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0476b6cd",
+  "annotated_flood_pct": 78.86439732142857,
+  "annotated_water_pct": 11.527423469387756,
+  "measured_flood_pct": 41.39,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 41.39,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0bd439d2",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0c19d0a2",
+  "annotated_flood_pct": 10.959422831632653,
+  "annotated_water_pct": 27.921715561224488,
+  "measured_flood_pct": 23.21,
+  "measured_water_before_pct": 1.82,
+  "measured_water_after_pct": 24.97,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b1e3288",
+  "annotated_flood_pct": 0.16741071428571427,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0056684b",
+  "annotated_flood_pct": 59.51251594387755,
+  "annotated_water_pct": 16.946348852040817,
+  "measured_flood_pct": 11.54,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 11.54,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0232bc7a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.23,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.23,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_007aeab8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0846a368",
+  "annotated_flood_pct": 48.292012117346935,
+  "annotated_water_pct": 1.5206473214285714,
+  "measured_flood_pct": 16.35,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 16.35,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0aaaf417",
+  "annotated_flood_pct": 0.37667410714285715,
+  "annotated_water_pct": 10.032684948979592,
+  "measured_flood_pct": 1.15,
+  "measured_water_before_pct": 9.33,
+  "measured_water_after_pct": 2.96,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00a14c0c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.1,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.1,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0118231f",
+  "annotated_flood_pct": 71.42059948979592,
+  "annotated_water_pct": 0.053810586734693876,
+  "measured_flood_pct": 20.73,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 20.73,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_008019bf",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_02373c00",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.5,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.5,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05b979de",
+  "annotated_flood_pct": 2.556999362244898,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_06a5073f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 31.51108099489796,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0bd56c1d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.62,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.62,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b1db62c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 25.15,
+  "measured_water_before_pct": 1.13,
+  "measured_water_after_pct": 26.26,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01d29b23",
+  "annotated_flood_pct": 6.467235331632653,
+  "annotated_water_pct": 1.3293207908163265,
+  "measured_flood_pct": 0.54,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.54,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05001c67",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01c4c929",
+  "annotated_flood_pct": 89.78794642857143,
+  "annotated_water_pct": 4.665577168367347,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_02dd83ff",
+  "annotated_flood_pct": 43.02056760204081,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 17.76,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 17.76,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_02286718",
+  "annotated_flood_pct": 15.822305484693878,
+  "annotated_water_pct": 5.046237244897959,
+  "measured_flood_pct": 6.11,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 6.11,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03cf05b7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 7.95,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 7.95,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0317aad7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01e43959",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.62,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.62,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07e8e4ae",
+  "annotated_flood_pct": 78.90027104591837,
+  "annotated_water_pct": 1.8096301020408163,
+  "measured_flood_pct": 39.77,
+  "measured_water_before_pct": 1.52,
+  "measured_water_after_pct": 40.33,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0cafe5bd",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.23,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.23,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_058fac1f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_023ceeb0",
+  "annotated_flood_pct": 53.140943877551024,
+  "annotated_water_pct": 0.37667410714285715,
+  "measured_flood_pct": 9.9,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 9.9,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_097aa162",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.62,
+  "measured_water_before_pct": 1.59,
+  "measured_water_after_pct": 5.71,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a8ccffb",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bbdb819",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 8.63,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 8.63,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0db157a8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b0b3b67",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.14,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.14,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05fb9a30",
+  "annotated_flood_pct": 5.815529336734694,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.82,
+  "measured_water_before_pct": 2.03,
+  "measured_water_after_pct": 2.82,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07646a08",
+  "annotated_flood_pct": 0.568000637755102,
+  "annotated_water_pct": 1.1419802295918366,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04c04a2b",
+  "annotated_flood_pct": 84.30125956632654,
+  "annotated_water_pct": 0.6756218112244898,
+  "measured_flood_pct": 33.05,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 33.05,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0aa7b760",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01c80ae8",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0262276a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.97,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c1c988e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07a2a0bd",
+  "annotated_flood_pct": 39.83577806122449,
+  "annotated_water_pct": 45.392219387755105,
+  "measured_flood_pct": 43.7,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 43.7,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_06a08d3b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.73,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.73,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01fcdd19",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0018784d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_00ac6f2e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03f33e96",
+  "annotated_flood_pct": 74.23867984693878,
+  "annotated_water_pct": 6.937579719387755,
+  "measured_flood_pct": 37.07,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 37.07,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_02a106eb",
+  "annotated_flood_pct": 39.54081632653061,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.81,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.81,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d9a8be7",
+  "annotated_flood_pct": 17.51235650510204,
+  "annotated_water_pct": 22.566565688775512,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a60d6a1",
+  "annotated_flood_pct": 12.33657525510204,
+  "annotated_water_pct": 15.64891581632653,
+  "measured_flood_pct": 6.16,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 6.16,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b3bf664",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.8,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.8,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_09937e78",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.11,
+  "measured_water_before_pct": 1.12,
+  "measured_water_after_pct": 3.83,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_09987650",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 3.107063137755102,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b609bda",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0af11b9c",
+  "annotated_flood_pct": 81.17625956632654,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 35.68,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 35.68,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0bdf1975",
+  "annotated_flood_pct": 31.634646045918366,
+  "annotated_water_pct": 29.03579400510204,
+  "measured_flood_pct": 22.05,
+  "measured_water_before_pct": 4.37,
+  "measured_water_after_pct": 24.35,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0597ce39",
+  "annotated_flood_pct": 20.599489795918366,
+  "annotated_water_pct": 33.685427295918366,
+  "measured_flood_pct": 7.49,
+  "measured_water_before_pct": 13.47,
+  "measured_water_after_pct": 10.41,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_09d39211",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08294022",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.39,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.39,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_042fb68c",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.45,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.45,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_089305c3",
+  "annotated_flood_pct": 30.560427295918366,
+  "annotated_water_pct": 3.009406887755102,
+  "measured_flood_pct": 3.26,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.26,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a30d512",
+  "annotated_flood_pct": 30.032286352040817,
+  "annotated_water_pct": 18.801817602040817,
+  "measured_flood_pct": 22.78,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 22.78,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08a9c384",
+  "annotated_flood_pct": 7.192681760204081,
+  "annotated_water_pct": 1.9431600765306123,
+  "measured_flood_pct": 1.55,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.55,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_075cce34",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.43,
+  "measured_water_before_pct": 12.77,
+  "measured_water_after_pct": 12.15,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c55e2cd",
+  "annotated_flood_pct": 90.4037786989796,
+  "annotated_water_pct": 1.7558195153061225,
+  "measured_flood_pct": 4.13,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.13,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0814fff4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0034fe25",
+  "annotated_flood_pct": 62.93447066326531,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 23.14,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 23.14,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00995f0d",
+  "annotated_flood_pct": 44.842155612244895,
+  "annotated_water_pct": 0.9386957908163265,
+  "measured_flood_pct": 13.59,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 13.59,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08ef8a59",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0ae0958b",
+  "annotated_flood_pct": 19.587053571428573,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.66,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.66,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a00ca98",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_06848852",
+  "annotated_flood_pct": 0.6736288265306123,
+  "annotated_water_pct": 1.8295599489795917,
+  "measured_flood_pct": 1.95,
+  "measured_water_before_pct": 1.69,
+  "measured_water_after_pct": 3.5,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07adcf8e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.49,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.49,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d8e980a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.98,
+  "measured_water_before_pct": 1.51,
+  "measured_water_after_pct": 3.34,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_048e6a3f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01f19b27",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0129f46f",
+  "annotated_flood_pct": 57.14883609693877,
+  "annotated_water_pct": 27.49123086734694,
+  "measured_flood_pct": 21.38,
+  "measured_water_before_pct": 11.65,
+  "measured_water_after_pct": 25.07,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0a551a91",
+  "annotated_flood_pct": 6.343670280612245,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0a8d3b52",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08e4a4e5",
+  "annotated_flood_pct": 0.5400988520408163,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b630d16",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 4.8,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05fea847",
+  "annotated_flood_pct": 87.46611926020408,
+  "annotated_water_pct": 0.430484693877551,
+  "measured_flood_pct": 54.71,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 54.71,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05b3d40a",
+  "annotated_flood_pct": 42.7116549744898,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 13.89,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 13.89,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_037140fe",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05e4fd8b",
+  "annotated_flood_pct": 72.05636160714286,
+  "annotated_water_pct": 1.0483099489795917,
+  "measured_flood_pct": 28.22,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 28.22,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04bfaa7e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 14.86,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 14.86,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_075f18f4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_00573eff",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 10.41,
+  "measured_water_before_pct": 3.36,
+  "measured_water_after_pct": 13.75,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_04c05d9a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0628fb51",
+  "annotated_flood_pct": 50.003985969387756,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 12.75,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 12.75,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c592e2e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.71,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0754c71e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.37,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.37,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05c760dd",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.88,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.88,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_023e1d44",
+  "annotated_flood_pct": 43.04049744897959,
+  "annotated_water_pct": 0.5400988520408163,
+  "measured_flood_pct": 19.59,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 19.59,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0ad50453",
+  "annotated_flood_pct": 62.960379464285715,
+  "annotated_water_pct": 9.74170918367347,
+  "measured_flood_pct": 33.62,
+  "measured_water_before_pct": 0.54,
+  "measured_water_after_pct": 34.11,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0c79d22c",
+  "annotated_flood_pct": 26.012436224489797,
+  "annotated_water_pct": 53.91422193877551,
+  "measured_flood_pct": 20.31,
+  "measured_water_before_pct": 6.23,
+  "measured_water_after_pct": 22.47,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0c03a6ec",
+  "annotated_flood_pct": 26.422991071428573,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.53,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.53,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04b01002",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0320e856",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_078f53ee",
+  "annotated_flood_pct": 43.88950892857143,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 9.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 9.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a194062",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0ca08d96",
+  "annotated_flood_pct": 0.01992984693877551,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0182d58e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0288eb0a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a1fd7eb",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.01,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.01,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08e6e3e6",
+  "annotated_flood_pct": 0.7095025510204082,
+  "annotated_water_pct": 77.82804528061224,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05adaa1a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_002066c4",
+  "annotated_flood_pct": 79.11551339285714,
+  "annotated_water_pct": 14.863679846938776,
+  "measured_flood_pct": 72.35,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 72.35,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d9f6c1b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.67,
+  "measured_water_before_pct": 3.68,
+  "measured_water_after_pct": 5.79,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_021c71d4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.77,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.77,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05901d60",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01f80922",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c6ab936",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 16.08,
+  "measured_water_before_pct": 0.73,
+  "measured_water_after_pct": 16.6,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08c070f2",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 24.5,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 24.5,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0baee573",
+  "annotated_flood_pct": 28.248565051020407,
+  "annotated_water_pct": 9.213568239795919,
+  "measured_flood_pct": 13.65,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 13.65,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_001e3c87",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.43,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.43,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08ae334f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.8,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.8,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0094c744",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_09536389",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.48,
+  "measured_water_before_pct": 1.08,
+  "measured_water_after_pct": 0.59,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_065f088b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0756f7ed",
+  "annotated_flood_pct": 92.20942283163265,
+  "annotated_water_pct": 0.7513552295918368,
+  "measured_flood_pct": 57.05,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 57.05,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0283d405",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_025e6ae6",
+  "annotated_flood_pct": 0.025908801020408163,
+  "annotated_water_pct": 0.4723373724489796,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_070380aa",
+  "annotated_flood_pct": 4.7592474489795915,
+  "annotated_water_pct": 0.5121970663265306,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04331e63",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 28.52,
+  "measured_water_before_pct": 4.94,
+  "measured_water_after_pct": 28.59,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_03438402",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0195a970",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.27,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.27,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_026559c7",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_07e3c57c",
+  "annotated_flood_pct": 55.29336734693877,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 31.33,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 31.33,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0a992094",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 2.77,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_085bad5b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_075cf522",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.39,
+  "measured_water_before_pct": 1.28,
+  "measured_water_after_pct": 2.27,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_060c0d67",
+  "annotated_flood_pct": 11.66095344387755,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.38,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.38,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_09b8144d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d8ab6ca",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0750980a",
+  "annotated_flood_pct": 1.6681281887755102,
+  "annotated_water_pct": 0.13552295918367346,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b3a11a5",
+  "annotated_flood_pct": 48.692602040816325,
+  "annotated_water_pct": 49.42602040816327,
+  "measured_flood_pct": 77.64,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 77.64,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b666c10",
+  "annotated_flood_pct": 2.020886479591837,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0115e549",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0087a5b3",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.99,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.99,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c80cab2",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05ea5882",
+  "annotated_flood_pct": 94.7524713010204,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 31.37,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 31.37,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_013000c9",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.02,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.02,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_093f0368",
+  "annotated_flood_pct": 0.47831632653061223,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_006c9981",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.51,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.51,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0cc1a4ad",
+  "annotated_flood_pct": 10.803970025510203,
+  "annotated_water_pct": 0.6118463010204082,
+  "measured_flood_pct": 2.85,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.85,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_072953a1",
+  "annotated_flood_pct": 92.04201211734694,
+  "annotated_water_pct": 0.05580357142857143,
+  "measured_flood_pct": 16.31,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 16.31,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_07c53563",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a9d785c",
+  "annotated_flood_pct": 1.327327806122449,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.78,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.78,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_02eed4ac",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.77,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.77,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03d456f3",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c643455",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 9.26,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 9.26,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00fdc8bd",
+  "annotated_flood_pct": 69.17649872448979,
+  "annotated_water_pct": 3.6910076530612246,
+  "measured_flood_pct": 55.4,
+  "measured_water_before_pct": 1.11,
+  "measured_water_after_pct": 56.5,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_017f9d33",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a03d7d5",
+  "annotated_flood_pct": 12.218989158163266,
+  "annotated_water_pct": 6.5170599489795915,
+  "measured_flood_pct": 5.83,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.83,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0cd25a59",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0c7452b9",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05a324e9",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.13,
+  "measured_water_before_pct": 0.85,
+  "measured_water_after_pct": 4.8,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d30e6f4",
+  "annotated_flood_pct": 36.78252551020408,
+  "annotated_water_pct": 21.61391900510204,
+  "measured_flood_pct": 3.33,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.33,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0181deea",
+  "annotated_flood_pct": 90.48150510204081,
+  "annotated_water_pct": 0.5400988520408163,
+  "measured_flood_pct": 56.91,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 56.91,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08bc6ea1",
+  "annotated_flood_pct": 54.12348533163265,
+  "annotated_water_pct": 15.288185586734693,
+  "measured_flood_pct": 41.4,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 41.4,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bff265a",
+  "annotated_flood_pct": 24.705038265306122,
+  "annotated_water_pct": 0.9865274234693877,
+  "measured_flood_pct": 6.83,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 6.83,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b208e9a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 16.14,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 16.14,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_081b3efd",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.64,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.64,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_064e6e0b",
+  "annotated_flood_pct": 12.627551020408163,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_001e783f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0478ff8e",
+  "annotated_flood_pct": 3.2126913265306123,
+  "annotated_water_pct": 1.3333067602040816,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_08bda72a",
+  "annotated_flood_pct": 23.256138392857142,
+  "annotated_water_pct": 9.755660076530612,
+  "measured_flood_pct": 2.89,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.89,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0449fd3c",
+  "annotated_flood_pct": 2.1464445153061225,
+  "annotated_water_pct": 0.21125637755102042,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_04af29db",
+  "annotated_flood_pct": 36.029177295918366,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 4.41,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 4.41,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_033bc34a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 11.67,
+  "measured_water_before_pct": 22.69,
+  "measured_water_after_pct": 13.82,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01dfba5d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_04425f2f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01a2b11b",
+  "annotated_flood_pct": 21.374760841836736,
+  "annotated_water_pct": 24.230707908163264,
+  "measured_flood_pct": 1.24,
+  "measured_water_before_pct": 3.54,
+  "measured_water_after_pct": 3.43,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0ce63390",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 3.2,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 3.2,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_081e5630",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08a5d1c4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 1.13,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0004f885",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.41,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.41,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_006912b9",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 10.63,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 10.63,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0cee1654",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01b01577",
+  "annotated_flood_pct": 0.3288424744897959,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04a5ce94",
+  "annotated_flood_pct": 2.1544164540816326,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d0d1331",
+  "annotated_flood_pct": 94.54121492346938,
+  "annotated_water_pct": 0.5759725765306123,
+  "measured_flood_pct": 21.7,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 21.7,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_09179c49",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.4,
+  "measured_water_before_pct": 0.62,
+  "measured_water_after_pct": 2.02,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b000e0e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08ecef27",
+  "annotated_flood_pct": 6.6167091836734695,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_06192d47",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 1.36,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_070e829b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 11.22,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 11.22,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0243df82",
+  "annotated_flood_pct": 5.869339923469388,
+  "annotated_water_pct": 0.20926339285714285,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_059c00c4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0847541b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0521180e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07e253df",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_015ce82e",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0ba930a0",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_089ddd8f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 12.16,
+  "measured_water_before_pct": 15.45,
+  "measured_water_after_pct": 12.16,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_042729e0",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_007ed829",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.92,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.92,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_08797db2",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.81,
+  "measured_water_before_pct": 3.56,
+  "measured_water_after_pct": 2.99,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b7d07f3",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_004f86e7",
+  "annotated_flood_pct": 2.0308514030612246,
+  "annotated_water_pct": 1.106106505102041,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_04f6154e",
+  "annotated_flood_pct": 46.25518176020408,
+  "annotated_water_pct": 14.815848214285714,
+  "measured_flood_pct": 26.46,
+  "measured_water_before_pct": 9.23,
+  "measured_water_after_pct": 33.01,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_09e81d69",
+  "annotated_flood_pct": 73.39166135204081,
+  "annotated_water_pct": 2.024872448979592,
+  "measured_flood_pct": 22.74,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 22.74,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_083fb7a5",
+  "annotated_flood_pct": 31.07063137755102,
+  "annotated_water_pct": 10.241948341836734,
+  "measured_flood_pct": 8.3,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 8.3,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_07861f81",
+  "annotated_flood_pct": 0.30293367346938777,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05c44e8d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 14.05,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 14.05,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01599b10",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00f879b3",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 22.81,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 22.81,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_03338b2a",
+  "annotated_flood_pct": 47.303491709183675,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 9.86,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 9.86,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0695c62e",
+  "annotated_flood_pct": 15.148676658163266,
+  "annotated_water_pct": 2.122528698979592,
+  "measured_flood_pct": 2.23,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.23,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_04b4b26a",
+  "annotated_flood_pct": 64.96930803571429,
+  "annotated_water_pct": 9.829400510204081,
+  "measured_flood_pct": 30.24,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 30.24,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0417d19a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.5,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0b5ae3eb",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.92,
+  "measured_water_before_pct": 2.72,
+  "measured_water_after_pct": 7.52,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0454511a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0ae0ae29",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_05ff2f84",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.54,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.54,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_05cd59f2",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 2.05,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 2.05,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0657604b",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 5.67,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01d245f9",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.23,
+  "measured_water_before_pct": 2.47,
+  "measured_water_after_pct": 2.23,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_01f40ffd",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 6.89,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0375b07f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_009a3232",
+  "annotated_flood_pct": 70.10722257653062,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 16.88,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 16.88,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0abd3f4f",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_00f8be1d",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_01dda80a",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0ac11397",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0700b564",
+  "annotated_flood_pct": 5.022321428571429,
+  "annotated_water_pct": 26.183832908163264,
+  "measured_flood_pct": 16.98,
+  "measured_water_before_pct": 1.13,
+  "measured_water_after_pct": 17.99,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0ae3a8c6",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 1.22,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 1.22,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_09283447",
+  "annotated_flood_pct": 71.9905931122449,
+  "annotated_water_pct": 1.2216996173469388,
+  "measured_flood_pct": 35.88,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 35.88,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_044f01eb",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.1,
+  "measured_water_before_pct": 1.45,
+  "measured_water_after_pct": 0.91,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0d40e3dd",
+  "annotated_flood_pct": 18.0843431122449,
+  "annotated_water_pct": 14.676339285714286,
+  "measured_flood_pct": 9.19,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 9.19,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_06e27ca1",
+  "annotated_flood_pct": 21.372767857142858,
+  "annotated_water_pct": 3.635204081632653,
+  "measured_flood_pct": 11.8,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 11.8,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d2e0e23",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.5,
+  "measured_water_before_pct": 15.92,
+  "measured_water_after_pct": 4.07,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0a3cbfc1",
+  "annotated_flood_pct": 98.31792091836735,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 26.63,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 26.63,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0b82b8c6",
+  "annotated_flood_pct": 92.72560586734694,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 32.91,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 32.91,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_00d9867d",
+  "annotated_flood_pct": 75.40258290816327,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 45.1,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 45.1,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_09c204a2",
+  "annotated_flood_pct": 19.475446428571427,
+  "annotated_water_pct": 1.2436224489795917,
+  "measured_flood_pct": 13.09,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 13.09,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_0d8a0655",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ },
+ {
+  "stem": "pakistan2022_023eddf4",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0bdb6a57",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 5.42,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 5.42,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_02af8aef",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 10.49,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 10.49,
+  "geometry_warning": false
+ },
+ {
+  "stem": "pakistan2022_0113f7cc",
+  "annotated_flood_pct": 0.0,
+  "annotated_water_pct": 0.0,
+  "measured_flood_pct": 0.0,
+  "measured_water_before_pct": 0.0,
+  "measured_water_after_pct": 0.0,
+  "geometry_warning": true
+ }
+]

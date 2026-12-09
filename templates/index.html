@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAR Land-Cover Classification — Review-1</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Deep Learning Based Multi-Source Satellite Image Matching — ResNet50 SAR land-cover classification with Grad-CAM explainability, a grounded chatbot, multi-source image matching, GeoTIFF inspection, community contribution, and a disaster-proxy comparison.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛰️</text></svg>">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script>
+  document.documentElement.classList.add('js');
+  // Applied before first paint: setting this after load makes the page flash
+  // white before turning dark. localStorage can throw in private mode, so the
+  // whole thing is guarded and simply falls back to the OS preference.
+  (function () {
+    var t;
+    try { t = localStorage.getItem('sarvision-theme'); } catch (e) { t = null; }
+    if (t !== 'light' && t !== 'dark') {
+      // The console is designed dark, so dark is the default. The OS
+      // preference only moves it to light when the user has asked for light.
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches
+        ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<nav class="rail" id="siteNav" aria-label="Console sections">
+  <a href="#top" class="rail-brand" aria-label="SARVision home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="6" height="6" rx="1"></rect><path d="M9 10.5 15 4.5"></path><path d="M15 19.5 9 13.5"></path><rect x="15" y="1.5" width="6" height="6" rx="1" transform="rotate(45 18 4.5)"></rect><rect x="15" y="16.5" width="6" height="6" rx="1" transform="rotate(45 18 19.5)"></rect></svg>
+  </a>
+
+  <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle sections">
+    <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+    <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+  </button>
+
+  <div class="rail-links" id="navLinks">
+    <a href="#top" class="rail-link" data-nav-link>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path><circle cx="12" cy="12" r="8.5"></circle></svg>
+      <em>Overview</em>
+    </a>
+    <a href="#evidence" class="rail-link" data-nav-link>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="1.5"></rect><rect x="13" y="4" width="8" height="16" rx="1.5"></rect></svg>
+      <em>Sources</em>
+    </a>
+    <a href="#features" class="rail-link" data-nav-link>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
+      <em>Modules</em>
+    </a>
+    <a href="#how-it-works" class="rail-link" data-nav-link>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h7a4 4 0 0 1 4 4v4a4 4 0 0 0 4 4h1"></path><circle cx="4" cy="6" r="1.6"></circle><circle cx="20" cy="18" r="1.6"></circle></svg>
+      <em>Signal path</em>
+    </a>
+    <a href="#try-it" class="rail-link" data-nav-link>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+      <em>Workspace</em>
+    </a>
+    <a href="#faq" class="rail-link" data-nav-link>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.2 9a2.9 2.9 0 1 1 3.9 2.7c-.8.3-1.1 1-1.1 1.8v.5"></path><circle cx="12" cy="17.6" r="0.9" fill="currentColor" stroke="none"></circle><circle cx="12" cy="12" r="9.2"></circle></svg>
+      <em>Notes</em>
+    </a>
+  </div>
+
+  <button type="button" id="themeToggle" class="theme-toggle"
+          aria-label="Switch to light theme" title="Switch theme" aria-pressed="true">
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4.2"></circle>
+      <path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.1 6.1 4.6 4.6M19.4 19.4l-1.5-1.5M17.9 6.1l1.5-1.5M4.6 19.4l1.5-1.5"></path>
+    </svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20.5 14.3A8.4 8.4 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8z"></path>
+    </svg>
+  </button>
+
+  <span class="rail-status" title="Model loaded"><span class="rail-dot"></span><em>ONLINE</em></span>
+</nav>
+
+<div class="statusbar" role="status">
+  <span class="sb-id">SAR<b>VISION</b><i>land-cover console</i></span>
+  <span class="sb-chips">
+    <span class="sb-chip"><i>MODEL</i>dual-modality</span>
+    <span class="sb-chip"><i>BACKBONE</i>ResNet50</span>
+    <span class="sb-chip"><i>CLASSES</i>7</span>
+    <a href="#try-it" class="sb-run">Run a scene</a>
+  </span>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="hero-badge"><span class="dot"></span><strong>Live</strong><span class="sep">|</span><span class="sensors">Sentinel-1 SAR + Sentinel-2 optical</span><span class="sep">|</span>ResNet50</p>
+      <h1><span class="line"><span>Deep Learning Based</span></span><span class="line"><span class="grad">Multi&#8209;Source Satellite Image Matching</span></span></h1>
+      <p class="subtitle">SAR land-cover classification with ResNet50 &amp; Grad-CAM explainability, paired with an AI-Assistant chatbot and deep-feature multi-source image matching.</p>
+      <p class="hero-rotator">Works with <span class="rotator" data-rotate="Sentinel-1 SAR|Sentinel-2 optical|GeoTIFF uploads|7 land-cover classes"></span></p>
+      <div class="hero-ctas">
+        <a href="#try-it" class="btn btn-primary btn-lg">
+          Open the workspace
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#how-it-works" class="btn btn-secondary btn-lg">Trace the signal path</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <figure class="shot" data-compare>
+        <img class="shot-base" src="{{ url_for('static', filename='img/cam_residential.jpg') }}"
+             alt="Grad-CAM heatmap over the SAR image" width="512" height="512" fetchpriority="high">
+        <div class="shot-reveal">
+          <img src="{{ url_for('static', filename='img/sar_residential.jpg') }}"
+               alt="Sentinel-1 SAR image of a residential area" width="512" height="512">
+        </div>
+        <span class="shot-tag shot-tag-l">SAR input</span>
+        <span class="shot-tag shot-tag-r">Grad-CAM</span>
+        <button class="shot-handle" type="button" aria-label="Drag to compare the SAR input with the Grad-CAM heatmap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </figure>
+    </div>
+  </header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item"><b>7</b> land-cover classes</span>
+    <span class="marquee-item"><b>ResNet50</b> transfer learning</span>
+    <span class="marquee-item"><b>Grad-CAM</b> explainability</span>
+    <span class="marquee-item"><b>Sentinel-1</b> C-band SAR</span>
+    <span class="marquee-item"><b>Sentinel-2</b> optical</span>
+    <span class="marquee-item"><b>Sentinel-1 GRD</b> sigma-nought</span>
+    <span class="marquee-item"><b>Temperature-scaled</b> calibration</span>
+    <span class="marquee-item"><b>AI-Assistant</b> chatbot</span>
+    <span class="marquee-item"><b>GeoTIFF + EXIF</b> inspector</span>
+    <span class="marquee-item"><b>Deep-feature</b> cosine matching</span>
+  </div>
+</div>
+
+<main id="main-content">
+  {% if not is_trained %}
+  <div class="banner warning reveal">
+    <svg class="banner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+    <div>No fine-tuned weights found at <code>models/sar_resnet50.keras</code>. Running with an
+    ImageNet-pretrained ResNet50 backbone and an <strong>untrained</strong> 7-class head — predictions
+    below are for pipeline demonstration only, not meaningful yet. Run <code>train.py</code> on a real
+    SAR dataset, then restart the app. The chatbot is told about this status and will disclose it.</div>
+  </div>
+  {% elif is_dual_modality %}
+  {% else %}
+  <div class="banner info reveal">
+    <svg class="banner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+    <div>SAR-only model loaded — trained and validated on real SAR imagery only. An optical (non-SAR)
+    upload will still be classified (see the note below), but that result is not backed by optical
+    training data yet. Run <code>train_dual_modality.py</code> to add genuine optical support.</div>
+  </div>
+  {% endif %}
+
+  {% if not groq_ok %}
+  <div class="banner error reveal">
+    <svg class="banner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+    <div><code>GROQ_API_KEY</code> is not configured. Add a valid key to your local <code>.env</code> file
+    (see <code>.env.example</code>) and restart the app to enable the chatbot.</div>
+  </div>
+  {% endif %}
+
+
+<section class="trustrow" aria-label="How this build is grounded">
+  <div class="trustrow-inner">
+    <div class="trust">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8"></path><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z"></path></svg>
+      <div><b>Real Copernicus scenes</b><span>Every image is genuine Sentinel-1 or Sentinel-2 data &mdash; nothing synthetic, nothing stock.</span></div>
+    </div>
+    <div class="trust">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 10h18"></path><path d="M9 4v16"></path></svg>
+      <div><b>Known limits, stated</b><span>Five of seven classes share a Sentinel-1 scene across train and val, so these validation scores read high &mdash; the paper&rsquo;s scene-disjoint run is the conservative number.</span></div>
+    </div>
+    <div class="trust">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"></path><path d="M7 15l4-5 3 3 4-6"></path></svg>
+      <div><b>Numbers you can trace</b><span>Each reported figure maps back to a raw training log and a per-image prediction file.</span></div>
+    </div>
+  </div>
+</section>
+
+  <!-- ==================================================== evidence strip -->
+  <section class="section evidence" id="evidence">
+    <div class="evidence-inner">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Same ground, two satellites</span>
+        <h2>What multi-source really means</h2>
+        <p>One patch of ground near Bengaluru, imaged by a radar satellite and an optical one.
+           Radar answers to roughness and structure, optical to reflectance &mdash; which is exactly
+           why matching across them is hard.</p>
+      </div>
+      <div class="evidence-grid reveal" data-stagger>
+        <figure class="evidence-pair">
+          <span class="evidence-im"><img src="{{ url_for('static', filename='img/pair_lake_opt.jpg') }}" alt="Sentinel-2 optical image of a lake" loading="lazy" width="512" height="512"><em>Sentinel-2 &middot; optical</em></span>
+          <span class="evidence-im"><img src="{{ url_for('static', filename='img/pair_lake_sar.jpg') }}" alt="Sentinel-1 radar image of the same lake" loading="lazy" width="512" height="512"><em>Sentinel-1 &middot; radar</em></span>
+          <figcaption>Lake &mdash; water goes near-black in radar</figcaption>
+        </figure>
+        <figure class="evidence-pair">
+          <span class="evidence-im"><img src="{{ url_for('static', filename='img/pair_reservoir_opt.jpg') }}" alt="Sentinel-2 optical image of a reservoir" loading="lazy" width="512" height="512"><em>Sentinel-2 &middot; optical</em></span>
+          <span class="evidence-im"><img src="{{ url_for('static', filename='img/pair_reservoir_sar.jpg') }}" alt="Sentinel-1 radar image of the same reservoir" loading="lazy" width="512" height="512"><em>Sentinel-1 &middot; radar</em></span>
+          <figcaption>Reservoir &mdash; the shoreline matches arm for arm</figcaption>
+        </figure>
+        <figure class="evidence-pair">
+          <span class="evidence-im"><img src="{{ url_for('static', filename='img/pair_airport_opt.jpg') }}" alt="Sentinel-2 optical image of an airport" loading="lazy" width="512" height="512"><em>Sentinel-2 &middot; optical</em></span>
+          <span class="evidence-im"><img src="{{ url_for('static', filename='img/pair_airport_sar.jpg') }}" alt="Sentinel-1 radar image of the same airport" loading="lazy" width="512" height="512"><em>Sentinel-1 &middot; radar</em></span>
+          <figcaption>Airport &mdash; runways turn into bright metal returns</figcaption>
+        </figure>
+      </div>
+      <p class="evidence-note reveal">Both products are real Copernicus scenes, cropped to one identical
+         1.28&nbsp;km footprint and co-registered on the same UTM grid.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ features -->
+  <section class="section" id="features">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Modules</span>
+      <h2>Six modules, one pipeline</h2>
+    </div>
+    <div class="feature-grid" data-stagger>
+      <div class="feature-card reveal">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+        </span>
+        <h3>ResNet50 Classification + Grad&#8209;CAM</h3>
+        <p>A transfer-learned ResNet50 backbone predicts one of 7 real land-cover classes with a full probability breakdown, then Grad&#8209;CAM highlights exactly which pixels drove the call.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        </span>
+        <h3>AI Assistant</h3>
+        <p>Ask about a result in plain language. The assistant answers strictly from the model's own structured output — it never sees the raw image and never invents a category outside the 7 trained classes.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M21 8V5a2 2 0 0 0-2-2h-3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path><path d="M3 16v3a2 2 0 0 0 2 2h3"></path></svg>
+        </span>
+        <h3>Multi-Source Image Matching</h3>
+        <p>Compares two images — SAR or optical, from different crops or acquisitions — via cosine similarity between deep-feature embeddings pulled from the same trained backbone.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        </span>
+        <h3>GeoTIFF &amp; EXIF Inspector</h3>
+        <p>Detects the file's real format straight from its own tags and reads any embedded georeferencing metadata — CRS, bounding box, pixel scale, capture time.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </span>
+        <h3>Community Dataset Contribution</h3>
+        <p>Submitted images are re-run through the classifier against the claimed label — confidence of 50% or higher auto-accepts into the pool, otherwise it's queued for manual review.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69s-5.5 5.79-5.5 10.31a5.5 5.5 0 1 0 11 0c0-4.52-5.5-10.31-5.5-10.31z"></path></svg>
+        </span>
+        <h3>Before/After Flood Proxy <span class="badge-future">Future Work</span></h3>
+        <p>Not yet available in this build. The classifier was trained for static per-image labeling, not change detection, so its probabilities were never designed to be differenced across acquisitions &mdash; producing a flood signal this way that's reliable rather than spurious has proven difficult, and closing that gap needs a model trained explicitly on temporal pairs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ how it works -->
+  <section class="section section-alt pipeline" id="how-it-works">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Signal path</span>
+      <h2>How a classification happens</h2>
+      <p>From raw image to an explained, grounded answer &mdash; five steps, all visible in the code.</p>
+    </div>
+    <div class="pipeline-grid">
+      <ol class="pipeline-steps">
+        <li class="pstep is-active" data-step="0">
+          <span class="pstep-num">01</span>
+          <div>
+            <h3>Upload or pick a sample</h3>
+            <p>Drop in a SAR image, or choose a placeholder sample to test the pipeline instantly.</p>
+          </div>
+        </li>
+        <li class="pstep" data-step="1">
+          <span class="pstep-num">02</span>
+          <div>
+            <h3>Preprocess</h3>
+            <p>Resized to 224&times;224 and run through ResNet50's own <code>preprocess_input</code>.</p>
+          </div>
+        </li>
+        <li class="pstep" data-step="2">
+          <span class="pstep-num">03</span>
+          <div>
+            <h3>ResNet50 inference</h3>
+            <p>The fine-tuned backbone outputs a predicted class and a full 7-way probability distribution.</p>
+          </div>
+        </li>
+        <li class="pstep" data-step="3">
+          <span class="pstep-num">04</span>
+          <div>
+            <h3>Grad-CAM</h3>
+            <p>Gradients from <code>conv5_block3_out</code> generate a heatmap over the region that drove the decision.</p>
+          </div>
+        </li>
+        <li class="pstep" data-step="4">
+          <span class="pstep-num">05</span>
+          <div>
+            <h3>Ask the AI assistant</h3>
+            <p>Optionally question the result &mdash; answers stay grounded strictly in the output above.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="pipeline-sticky" aria-hidden="true">
+        <div class="pipeline-stage">
+          <img class="pframe is-on" data-frame="0" src="{{ url_for('static', filename='img/sar_river.jpg') }}" alt="" loading="lazy">
+          <img class="pframe" data-frame="1" src="{{ url_for('static', filename='img/sar_residential.jpg') }}" alt="" loading="lazy">
+          <img class="pframe" data-frame="2" src="{{ url_for('static', filename='img/sar_highway.jpg') }}" alt="" loading="lazy">
+          <img class="pframe" data-frame="3" src="{{ url_for('static', filename='img/cam_highway.jpg') }}" alt="" loading="lazy">
+          <img class="pframe" data-frame="4" src="{{ url_for('static', filename='img/cam_residential.jpg') }}" alt="" loading="lazy">
+          <span class="pipeline-scan"></span>
+          <span class="pipeline-caption" data-caption>Raw SAR input</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ stats -->
+  <section class="section stats-section">
+    <div class="stats-grid reveal">
+      <div class="stat"><span class="stat-value" data-count="7">0</span><span class="stat-label">Land-cover classes</span></div>
+      <div class="stat"><span class="stat-value" data-count="6">0</span><span class="stat-label">Pipeline modules implemented</span></div>
+      <div class="stat"><span class="stat-value">ResNet50</span><span class="stat-label">CNN backbone</span></div>
+      <div class="stat"><span class="stat-value">SAR + Optical</span><span class="stat-label">Modalities supported</span></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ try it -->
+  <section class="section" id="try-it">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Workspace</span>
+      <h2>Run a scene through it</h2>
+      <p>Every tool below calls the real Flask backend — nothing here is a mockup.</p>
+    </div>
+
+    <div class="tabs reveal">
+      <div class="tablist" role="tablist" aria-label="Demo tools">
+        <button class="tab" id="tabbtn-classify" role="tab" aria-selected="true" aria-controls="panel-classify" data-tab="classify">Classify &amp; Explain</button>
+        <button class="tab" id="tabbtn-match" role="tab" aria-selected="false" aria-controls="panel-match" tabindex="-1" data-tab="match">Multi-Source Matching</button>
+        <button class="tab" id="tabbtn-inspect" role="tab" aria-selected="false" aria-controls="panel-inspect" tabindex="-1" data-tab="inspect">GeoTIFF Inspector</button>
+        <button class="tab" id="tabbtn-contribute" role="tab" aria-selected="false" aria-controls="panel-contribute" tabindex="-1" data-tab="contribute">Community Contribution</button>
+        <button class="tab" id="tabbtn-disaster" role="tab" aria-selected="false" aria-controls="panel-disaster" tabindex="-1" data-tab="disaster">Flood Extent</button>
+      </div>
+
+      <!-- ---------------------------------------------------- classify -->
+      <div class="tab-panel is-active" id="panel-classify" role="tabpanel" aria-labelledby="tabbtn-classify">
+
+        <div class="panel reveal">
+          <h3>Provide a SAR image</h3>
+          <div class="upload-row">
+            <div class="upload-box">
+              <label for="fileInput">Upload a SAR image</label>
+              <div class="dropzone" id="dropzone">
+                <span class="dz-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.9A5 5 0 0 1 6 5.5a6.5 6.5 0 0 1 12.6 2A4.5 4.5 0 0 1 18 16"></path><polyline points="9 15 12 12 15 15"></polyline><line x1="12" y1="12" x2="12" y2="21"></line></svg>
+                </span>
+                <div class="dz-text">Drag &amp; drop, or click to browse</div>
+                <div class="dz-sub">.png, .jpg, .tif, .tiff</div>
+                <div class="dz-filename" id="dzFilename"></div>
+                <input type="file" id="fileInput" accept=".png,.jpg,.jpeg,.tif,.tiff">
+              </div>
+            </div>
+            <div class="upload-box">
+              <label for="sampleSelect">...or try a placeholder sample</label>
+              <select id="sampleSelect">
+                <option value="">(none)</option>
+                {% for f in sample_files %}
+                <option value="{{ f }}">{{ f }}</option>
+                {% endfor %}
+              </select>
+              <p class="hint">Synthetic placeholder images for pipeline demo/testing — not real SAR data.</p>
+            </div>
+          </div>
+          <div id="uploadPreviewBox" class="reveal" style="display:none; margin-top:14px;">
+            <h4 class="micro-label">Selected image</h4>
+            <img id="uploadPreview" alt="Selected image preview" style="max-width:260px; max-height:260px; border-radius:8px; display:block;">
+          </div>
+          <button id="classifyBtn" class="btn btn-primary" disabled>Classify Image</button>
+          <p id="statusMsg" class="status" role="status"></p>
+        </div>
+
+        <div class="panel reveal" id="resultsPanel" style="display:none;">
+          <h3>Classification result</h3>
+          <div class="results-grid">
+            <div>
+              <h4 class="micro-label">Predicted class</h4>
+              <div class="result-card">
+                <div id="predictedClass" class="class-chip"></div>
+                <div id="confidenceValue" class="sub-metric"></div>
+                <p id="contributionNote" class="hint" style="margin-top:10px;"></p>
+              </div>
+            </div>
+            <div>
+              <h4 class="micro-label">Probability distribution</h4>
+              <div id="probBars"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel reveal" id="gradcamPanel" style="display:none;">
+          <h3>Grad-CAM explainability</h3>
+          <p class="hint">Target layer: <code id="targetLayer"></code> (final ResNet50 convolutional block)</p>
+          <div class="image-grid">
+            <div class="image-card">
+              <h4>Original</h4>
+              <img id="imgOriginal" alt="Original SAR image">
+            </div>
+            <div class="image-card">
+              <h4>Grad-CAM Heatmap</h4>
+              <img id="imgHeatmap" alt="Grad-CAM heatmap overlay">
+            </div>
+            <div class="image-card">
+              <h4>Highlighted Region</h4>
+              <img id="imgHighlighted" alt="Class-highlighted region">
+            </div>
+          </div>
+          <details>
+            <summary>View structured context sent to Groq (grounding data)</summary>
+            <pre id="structuredContext"></pre>
+          </details>
+        </div>
+
+        <div class="panel reveal is-waiting" id="chatPanel">
+          <h3><span class="assist-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.5 9.5 0 0 1-2.8-.4L4 21l1.4-4.1A8.3 8.3 0 0 1 3.6 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4z"></path></svg></span>Ask the AI assistant</h3>
+          <p class="hint">
+            Answers are generated by Groq, strictly grounded in the ResNet50 prediction, probability
+            distribution, and Grad-CAM results above. Groq does not see the raw image and cannot override
+            the classification.
+          </p>
+          <p class="assist-wait">
+            <span class="assist-wait-dot"></span>
+            Waiting for a classification &mdash; run a scene above and the assistant unlocks here,
+            answering only from that result.
+          </p>
+          <div class="example-questions" id="exampleQuestions">
+            <button class="example-btn" data-q="What is the dominant land-cover class?">What is the dominant land-cover class?</button>
+            <button class="example-btn" data-q="How confident is the model?">How confident is the model?</button>
+            <button class="example-btn" data-q="Is there a river in this image?">Is there a river in this image?</button>
+            <button class="example-btn" data-q="Why was this classified this way?">Why was this classified this way?</button>
+            <button class="example-btn" data-q="Show the detected region.">Show the detected region.</button>
+          </div>
+          <div id="chatLog" class="chat-log"></div>
+          <form id="chatForm" class="chat-form">
+            <label class="sr-only" for="chatInput">Ask a question about this classification</label>
+            <input type="text" id="chatInput" placeholder="Ask about the classification, confidence, or Grad-CAM explanation..." autocomplete="off">
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- ---------------------------------------------------- match -->
+      <div class="tab-panel panel reveal" id="panel-match" role="tabpanel" aria-labelledby="tabbtn-match" hidden>
+        <h3>Multi-Source Image Matching</h3>
+        <p class="hint">
+          Compares two SAR images using cosine similarity between deep feature embeddings extracted from
+          the same trained ResNet50 backbone used for classification above. The two images do not need to
+          be pixel-aligned, and can come from different crops or acquisitions.
+        </p>
+        <div class="upload-row">
+          <div class="upload-box">
+            <label for="fileInputA">Image A</label>
+            <div class="dropzone" id="dropzoneA">
+              <span class="dz-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.9A5 5 0 0 1 6 5.5a6.5 6.5 0 0 1 12.6 2A4.5 4.5 0 0 1 18 16"></path><polyline points="9 15 12 12 15 15"></polyline><line x1="12" y1="12" x2="12" y2="21"></line></svg>
+              </span>
+              <div class="dz-text">Drag &amp; drop, or click to browse</div>
+              <div class="dz-sub">.png, .jpg, .tif, .tiff</div>
+              <div class="dz-filename" id="dzFilenameA"></div>
+              <input type="file" id="fileInputA" accept=".png,.jpg,.jpeg,.tif,.tiff">
+            </div>
+            <select id="sampleSelectA">
+              <option value="">...or pick a placeholder sample</option>
+              {% for f in sample_files %}
+              <option value="{{ f }}">{{ f }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="upload-box">
+            <label for="fileInputB">Image B</label>
+            <div class="dropzone" id="dropzoneB">
+              <span class="dz-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.9A5 5 0 0 1 6 5.5a6.5 6.5 0 0 1 12.6 2A4.5 4.5 0 0 1 18 16"></path><polyline points="9 15 12 12 15 15"></polyline><line x1="12" y1="12" x2="12" y2="21"></line></svg>
+              </span>
+              <div class="dz-text">Drag &amp; drop, or click to browse</div>
+              <div class="dz-sub">.png, .jpg, .tif, .tiff</div>
+              <div class="dz-filename" id="dzFilenameB"></div>
+              <input type="file" id="fileInputB" accept=".png,.jpg,.jpeg,.tif,.tiff">
+            </div>
+            <select id="sampleSelectB">
+              <option value="">...or pick a placeholder sample</option>
+              {% for f in sample_files %}
+              <option value="{{ f }}">{{ f }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+        <button id="matchBtn" class="btn btn-primary" disabled>Compare Images</button>
+        <p id="matchStatusMsg" class="status" role="status"></p>
+
+        <div id="matchResults" class="reveal" style="display:none; margin-top:22px;">
+          <div class="image-grid two-col">
+            <div class="image-card">
+              <h4 id="matchClassA">Image A</h4>
+              <img id="imgMatchA" alt="Image A">
+            </div>
+            <div class="image-card">
+              <h4 id="matchClassB">Image B</h4>
+              <img id="imgMatchB" alt="Image B">
+            </div>
+          </div>
+          <div class="result-card" style="margin-top:18px;">
+            <div class="prob-row">
+              <div class="prob-label">Similarity</div>
+              <div class="prob-track"><div class="prob-fill match-fill" id="matchSimFill"></div></div>
+              <div class="prob-pct" id="matchSimPct"></div>
+            </div>
+            <p id="matchVerdict" class="sub-metric"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---------------------------------------------------- inspect -->
+      <div class="tab-panel panel reveal" id="panel-inspect" role="tabpanel" aria-labelledby="tabbtn-inspect" hidden>
+        <h3>Modality &amp; GeoTIFF Inspector</h3>
+        <p class="hint">
+          Detects the uploaded file's real format (GeoTIFF vs. a plain raster) directly from its own
+          file tags, and reads any embedded georeferencing metadata (CRS, bounding box, pixel scale) --
+          GeoTIFF Support from the paper's Future Work section. Automatic SAR-vs-optical classification
+          is deliberately NOT claimed here: this project's SAR crops are false-color composites, so a
+          simple pixel-statistic guess could not reliably tell them apart from optical imagery when
+          tested against this project's own training data. The raw statistics are still shown below for
+          reference, and full modality classification is left as future work pending a labeled
+          multi-modality dataset (see README).
+        </p>
+        <div class="upload-row">
+          <div class="upload-box">
+            <label for="fileInputInspect">Upload an image to inspect</label>
+            <div class="dropzone" id="dropzoneInspect">
+              <span class="dz-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              </span>
+              <div class="dz-text">Drag &amp; drop, or click to browse</div>
+              <div class="dz-sub">.png, .jpg, .tif, .tiff (GeoTIFF supported)</div>
+              <div class="dz-filename" id="dzFilenameInspect"></div>
+              <input type="file" id="fileInputInspect" accept=".png,.jpg,.jpeg,.tif,.tiff">
+            </div>
+          </div>
+          <div class="upload-box">
+            <label for="sampleSelectInspect">...or try a placeholder sample</label>
+            <select id="sampleSelectInspect">
+              <option value="">(none)</option>
+              {% for f in sample_files %}
+              <option value="{{ f }}">{{ f }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+        <button id="inspectBtn" class="btn btn-primary" disabled>Inspect Image</button>
+        <p id="inspectStatusMsg" class="status" role="status"></p>
+
+        <div id="inspectResults" class="reveal" style="display:none; margin-top:18px;">
+          <div class="result-card">
+            <h4 class="micro-label">Detected format: <span id="inspectFormat"></span></h4>
+            <p id="inspectRouting" class="sub-metric" style="font-size:0.98rem;"></p>
+            <div id="geotiffBlock" style="display:none; margin-top:14px;">
+              <h4 class="micro-label">Embedded georeferencing metadata (GeoTIFF GIS tags)</h4>
+              <p id="geotiffSummary" class="sub-metric" style="font-size:1rem; margin-bottom:10px;"></p>
+              <div id="geotiffMeta" class="meta-grid"></div>
+            </div>
+            <div id="exifBlock" style="display:none; margin-top:14px;">
+              <h4 class="micro-label">Photo location tag (standard EXIF -- same tags Preview/Finder/Photos read)</h4>
+              <p id="exifSummary" class="sub-metric" style="font-size:1rem; margin-bottom:10px;"></p>
+              <div id="exifMeta" class="meta-grid"></div>
+            </div>
+            <details style="margin-top:10px;">
+              <summary>Raw pixel statistics (informational only, not a classifier)</summary>
+              <div id="imageSignals" class="meta-grid"></div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---------------------------------------------------- contribute -->
+      <div class="tab-panel panel reveal" id="panel-contribute" role="tabpanel" aria-labelledby="tabbtn-contribute" hidden>
+        <h3>Community Dataset Contribution</h3>
+        <p class="hint">
+          Submit a SAR image with the land-cover class you believe it belongs to. The image is run back
+          through the trained classifier: if the model's own confidence in <em>your claimed label</em> is
+          50% or higher, it is accepted automatically into the contribution pool; otherwise it is queued
+          for manual review. This is a starting filter, not a guarantee of correctness — the pool is kept
+          separate from the curated training data, and folding it in is a deliberate manual step.
+        </p>
+        <div class="upload-row">
+          <div class="upload-box">
+            <label for="fileInputContribute">Upload your SAR image</label>
+            <div class="dropzone" id="dropzoneContribute">
+              <span class="dz-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </span>
+              <div class="dz-text">Drag &amp; drop, or click to browse</div>
+              <div class="dz-sub">.png, .jpg, .tif, .tiff</div>
+              <div class="dz-filename" id="dzFilenameContribute"></div>
+              <input type="file" id="fileInputContribute" accept=".png,.jpg,.jpeg,.tif,.tiff">
+            </div>
+          </div>
+          <div class="upload-box">
+            <label for="labelSelectContribute">What land-cover class is this?</label>
+            <select id="labelSelectContribute">
+              <option value="">(choose a class)</option>
+              {% for c in class_names %}
+              <option value="{{ c }}">{{ c }}</option>
+              {% endfor %}
+            </select>
+            <p class="hint">This is your claimed label — the classifier's own confidence in it decides whether the submission is auto-accepted.</p>
+          </div>
+        </div>
+        <button id="contributeBtn" class="btn btn-primary" disabled>Submit Contribution</button>
+        <p id="contributeStatusMsg" class="status" role="status"></p>
+
+        <div id="contributeResults" class="reveal" style="display:none; margin-top:18px;">
+          <div class="result-card">
+            <h4 class="micro-label">Decision: <span id="contributeDecision"></span></h4>
+            <p id="contributeReason" class="sub-metric" style="font-size:0.98rem;"></p>
+            <div id="contributeProbBars" style="margin-top:14px;"></div>
+          </div>
+          <details style="margin-top:10px;">
+            <summary>Contribution pool size so far (accepted / pending review, per class)</summary>
+            <div id="contributePoolStats" class="pool-table"></div>
+          </details>
+        </div>
+
+        <div class="gallery-section" style="margin-top:26px;">
+          <div class="gallery-header">
+            <h4 class="micro-label" style="margin:0;">Submitted images</h4>
+            <div class="gallery-bucket-toggle" role="tablist" aria-label="Contribution bucket">
+              <button type="button" class="gallery-bucket-btn active" data-bucket="accepted">Accepted</button>
+              <button type="button" class="gallery-bucket-btn" data-bucket="pending_review">Pending Review</button>
+            </div>
+            <button type="button" id="galleryRefreshBtn" class="btn btn-secondary btn-sm">Refresh</button>
+          </div>
+          <p id="galleryStatusMsg" class="status" role="status"></p>
+          <div id="galleryGrid" class="gallery-grid"></div>
+        </div>
+      </div>
+
+      <!-- ---------------------------------------------------- flood extent -->
+      <div class="tab-panel panel reveal" id="panel-disaster" role="tabpanel" aria-labelledby="tabbtn-disaster" hidden>
+        <h3>Flood Extent: Before / After</h3>
+        <p class="hint">
+          Upload a before and an after image of the same place. The flooded area is
+          highlighted automatically.
+        </p>
+        <div class="flood-mode" style="display:flex; gap:18px; align-items:center; margin:10px 0 16px;">
+          <label style="display:flex; gap:7px; align-items:center; cursor:pointer;">
+            <input type="radio" name="floodMode" value="photo" checked>
+            <span>Photograph</span>
+          </label>
+          <label style="display:flex; gap:7px; align-items:center; cursor:pointer;">
+            <input type="radio" name="floodMode" value="sar">
+            <span>Satellite (SAR)</span>
+          </label>
+          <span class="hint" id="floodModeHint" style="margin:0;">
+            Each photo is segmented on its own; photos are not aligned, so nothing is differenced.
+          </span>
+        </div>
+        <div id="photoResults" class="reveal" style="display:none; margin-top:22px;"></div>
+        <div class="upload-row">
+          <div class="upload-box">
+            <label for="fileInputBefore">Before <span id="beforeOptional" class="hint" style="font-weight:400;">(optional)</span></label>
+            <div class="dropzone" id="dropzoneBefore">
+              <span class="dz-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.9A5 5 0 0 1 6 5.5a6.5 6.5 0 0 1 12.6 2A4.5 4.5 0 0 1 18 16"></path><polyline points="9 15 12 12 15 15"></polyline><line x1="12" y1="12" x2="12" y2="21"></line></svg>
+              </span>
+              <div class="dz-text">Drag &amp; drop, or click to browse</div>
+              <div class="dz-sub">.png, .jpg, .tif, .tiff</div>
+              <div class="dz-filename" id="dzFilenameBefore"></div>
+              <input type="file" id="fileInputBefore" accept=".png,.jpg,.jpeg,.tif,.tiff">
+            </div>
+          </div>
+          <div class="upload-box">
+            <label for="fileInputAfter">After</label>
+            <div class="dropzone" id="dropzoneAfter">
+              <span class="dz-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.9A5 5 0 0 1 6 5.5a6.5 6.5 0 0 1 12.6 2A4.5 4.5 0 0 1 18 16"></path><polyline points="9 15 12 12 15 15"></polyline><line x1="12" y1="12" x2="12" y2="21"></line></svg>
+              </span>
+              <div class="dz-text">Drag &amp; drop, or click to browse</div>
+              <div class="dz-sub">.png, .jpg, .tif, .tiff</div>
+              <div class="dz-filename" id="dzFilenameAfter"></div>
+              <input type="file" id="fileInputAfter" accept=".png,.jpg,.jpeg,.tif,.tiff">
+            </div>
+          </div>
+        </div>
+        <p class="hint" style="margin-top:-4px;">
+          The pair must be co-registered and the same pixel size. Mismatched sizes are refused rather than
+          compared &mdash; misaligned pixels give a confident-looking but meaningless answer.
+        </p>
+        <button id="floodBtn" class="btn btn-primary" disabled>Map Flood Extent</button>
+        <p id="floodStatusMsg" class="status" role="status"></p>
+
+        <div id="floodResults" class="reveal" style="display:none; margin-top:22px;">
+          <div class="result-card">
+            <h4 class="micro-label">Verdict</h4>
+            <p id="floodVerdict" class="sub-metric" style="font-size:1rem;"></p>
+            <div id="floodStats" class="meta-grid"></div>
+          </div>
+
+          <div class="image-grid" style="margin-top:18px;">
+            <div class="image-card">
+              <h4>Before</h4>
+              <img id="imgFloodBefore" alt="Before image">
+            </div>
+            <div class="image-card">
+              <h4>After</h4>
+              <img id="imgFloodAfter" alt="After image">
+            </div>
+            <div class="image-card">
+              <h4>Flooded area (red)</h4>
+              <img id="imgFloodOverlay" alt="Flood extent overlay">
+              <p class="hint" style="margin-top:8px; line-height:1.7;">
+                <span style="color:#eb3c46;">&#9632;</span> <strong>flooded</strong> &mdash; dry before, under water after<br>
+                <span style="color:#3884ff;">&#9632;</span> water in both &mdash; the river or lake that is always there
+              </p>
+            </div>
+          </div>
+
+          <div id="floodZoomWrap" style="display:none; margin-top:18px;">
+            <h4 class="micro-label">Flooded area, zoomed</h4>
+            <p id="floodZoomCaption" class="hint" style="margin-bottom:10px;"></p>
+            <div class="image-card" style="max-width:520px;">
+              <img id="imgFloodZoom" alt="Close-up of the flooded area">
+            </div>
+          </div>
+
+          <details style="margin-top:14px;">
+            <summary>Method and limitations</summary>
+            <p id="floodMethod" class="hint" style="margin-top:10px;"></p>
+            <ul id="floodLimits" class="hint"></ul>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ faq -->
+  <section class="section section-alt" id="faq">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Operating notes</span>
+      <h2>What this build does and doesn&rsquo;t do</h2>
+      <p>The honest scope of this build — pulled straight from the project's own README and code.</p>
+    </div>
+    <div class="faq-list reveal">
+      <details class="faq-item">
+        <summary>What happens if no fine-tuned weights are found?</summary>
+        <p>The app falls back to an ImageNet-pretrained ResNet50 backbone with an untrained 7-class head. Predictions still run end-to-end, but they're for pipeline demonstration only — run <code>train.py</code> on real SAR data, then restart the app, to get meaningful results.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does the chatbot see the raw image, or can it invent results?</summary>
+        <p>No. Groq only receives the structured ResNet50 + Grad-CAM output — predicted class, probabilities, and target layer. It cannot re-classify the image or invent a land-cover category outside the 7 trained classes.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is SAR-vs-optical modality detection automatic?</summary>
+        <p>Not yet — deliberately left as future work. A naive pixel-statistic heuristic was tried and wasn't reliable enough against this project's own data (see <code>src/modality.py</code>), so it isn't claimed here. Raw signal statistics are still shown for reference.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is there a before/after flood-detection tool?</summary>
+        <p>Not in this build. It's listed as future work rather than offered as a live feature: the classifier was trained for static per-image labeling only, so differencing its probabilities across two acquisitions hasn't proven reliable enough to show as a working tool. Doing this properly needs a model trained explicitly on temporal pairs against real labeled flood events, which hasn't been built yet.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How does a community contribution get accepted?</summary>
+        <p>An uploaded image with a claimed label is run back through the classifier. If its confidence in that label is 50% or higher, it's auto-accepted into the contribution pool; otherwise it's queued for manual review. It's a starting filter, not a guarantee of correctness.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What's still deferred / future work?</summary>
+        <p>Siamese-network-based matching refinement and cross-sensor geometric registration, per the paper's Future Work section — everything else from that section now has a working implementation above.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============================================================ final cta -->
+  <section class="section cta-section reveal">
+    <h2>Put a real scene through it</h2>
+    <p>Every module above is live — upload a real SAR image or try a placeholder sample.</p>
+    <a href="#try-it" class="btn btn-primary btn-lg">Open the workspace</a>
+  </section>
+
+</main>
+
+
+<script>window.CLASS_COLORS = {{ class_colors | tojson }};</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+<script src="{{ url_for('static', filename='motion.js') }}" defer></script>
+</body>
+</html>

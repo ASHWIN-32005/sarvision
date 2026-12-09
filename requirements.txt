@@ -1,0 +1,9 @@
+tensorflow>=2.15,<3
+flask>=3.0
+groq>=0.9
+python-dotenv>=1.0
+pillow>=10.0
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+tifffile>=2024.1

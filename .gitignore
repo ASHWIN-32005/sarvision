@@ -1,0 +1,39 @@
+# ---- secrets: never commit ----
+.env
+.env.local
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# ---- trained weights: too large for Git, published as Release assets ----
+models/
+*.keras
+*.h5
+*.npz
+*.weights.h5
+
+# ---- environments ----
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ---- full datasets: only sample_images/ is committed ----
+data/train/
+data/val/
+data/train_optical/
+data/val_optical/
+data/_INVALID_DO_NOT_USE_test_optical_heldout/
+
+# ---- scratch and archives ----
+_backups/
+_to_delete/
+_exp_scratch/
+_repro_scratch/
+upload_parts/
+*.zip
+*.SAFE/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

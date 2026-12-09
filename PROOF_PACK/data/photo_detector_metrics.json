@@ -1,0 +1,616 @@
+{
+ "n_flooded": 60,
+ "n_not_flooded": 60,
+ "mean_water_flooded": 52.76,
+ "mean_water_not_flooded": 30.49,
+ "best_threshold_pct": 40,
+ "precision": 0.812,
+ "recall": 0.867,
+ "f1": 0.839,
+ "tp": 52,
+ "fp": 12,
+ "fn": 8,
+ "tn": 48,
+ "per_image": [
+  {
+   "file": "flood_395.jpg",
+   "label": 1,
+   "water_pct": 31.53
+  },
+  {
+   "file": "flood_431.jpg",
+   "label": 1,
+   "water_pct": 46.66
+  },
+  {
+   "file": "flood_042.jpg",
+   "label": 1,
+   "water_pct": 44.84
+  },
+  {
+   "file": "flood_266.jpg",
+   "label": 1,
+   "water_pct": 71.01
+  },
+  {
+   "file": "flood_524.jpg",
+   "label": 1,
+   "water_pct": 45.49
+  },
+  {
+   "file": "flood_498.jpg",
+   "label": 1,
+   "water_pct": 50.9
+  },
+  {
+   "file": "flood_415.jpg",
+   "label": 1,
+   "water_pct": 57.65
+  },
+  {
+   "file": "flood_311.jpg",
+   "label": 1,
+   "water_pct": 42.62
+  },
+  {
+   "file": "flood_489.jpg",
+   "label": 1,
+   "water_pct": 47.56
+  },
+  {
+   "file": "flood_367.jpg",
+   "label": 1,
+   "water_pct": 66.4
+  },
+  {
+   "file": "flood_224.jpg",
+   "label": 1,
+   "water_pct": 51.42
+  },
+  {
+   "file": "flood_517.jpg",
+   "label": 1,
+   "water_pct": 45.21
+  },
+  {
+   "file": "flood_143.jpg",
+   "label": 1,
+   "water_pct": 54.51
+  },
+  {
+   "file": "flood_289.jpg",
+   "label": 1,
+   "water_pct": 57.09
+  },
+  {
+   "file": "flood_144.jpg",
+   "label": 1,
+   "water_pct": 54.98
+  },
+  {
+   "file": "flood_098.jpg",
+   "label": 1,
+   "water_pct": 45.67
+  },
+  {
+   "file": "flood_257.jpg",
+   "label": 1,
+   "water_pct": 64.5
+  },
+  {
+   "file": "flood_151.jpg",
+   "label": 1,
+   "water_pct": 43.54
+  },
+  {
+   "file": "flood_318.jpg",
+   "label": 1,
+   "water_pct": 60.05
+  },
+  {
+   "file": "flood_102.jpg",
+   "label": 1,
+   "water_pct": 24.06
+  },
+  {
+   "file": "flood_076.jpg",
+   "label": 1,
+   "water_pct": 65.02
+  },
+  {
+   "file": "flood_339.jpg",
+   "label": 1,
+   "water_pct": 44.22
+  },
+  {
+   "file": "flood_484.jpg",
+   "label": 1,
+   "water_pct": 32.63
+  },
+  {
+   "file": "flood_104.jpg",
+   "label": 1,
+   "water_pct": 57.08
+  },
+  {
+   "file": "flood_363.jpg",
+   "label": 1,
+   "water_pct": 68.99
+  },
+  {
+   "file": "flood_445.jpg",
+   "label": 1,
+   "water_pct": 44.53
+  },
+  {
+   "file": "flood_324.jpg",
+   "label": 1,
+   "water_pct": 55.24
+  },
+  {
+   "file": "flood_210.jpg",
+   "label": 1,
+   "water_pct": 39.35
+  },
+  {
+   "file": "flood_454.jpg",
+   "label": 1,
+   "water_pct": 60.68
+  },
+  {
+   "file": "flood_267.jpg",
+   "label": 1,
+   "water_pct": 84.33
+  },
+  {
+   "file": "flood_064.jpg",
+   "label": 1,
+   "water_pct": 57.51
+  },
+  {
+   "file": "flood_015.jpg",
+   "label": 1,
+   "water_pct": 39.91
+  },
+  {
+   "file": "flood_096.jpg",
+   "label": 1,
+   "water_pct": 36.7
+  },
+  {
+   "file": "flood_409.jpg",
+   "label": 1,
+   "water_pct": 61.05
+  },
+  {
+   "file": "flood_002.jpg",
+   "label": 1,
+   "water_pct": 44.95
+  },
+  {
+   "file": "flood_506.jpg",
+   "label": 1,
+   "water_pct": 43.42
+  },
+  {
+   "file": "flood_342.jpg",
+   "label": 1,
+   "water_pct": 67.1
+  },
+  {
+   "file": "flood_250.jpg",
+   "label": 1,
+   "water_pct": 54.87
+  },
+  {
+   "file": "flood_334.jpg",
+   "label": 1,
+   "water_pct": 50.93
+  },
+  {
+   "file": "flood_065.jpg",
+   "label": 1,
+   "water_pct": 51.66
+  },
+  {
+   "file": "flood_196.jpg",
+   "label": 1,
+   "water_pct": 52.99
+  },
+  {
+   "file": "flood_228.jpg",
+   "label": 1,
+   "water_pct": 44.79
+  },
+  {
+   "file": "flood_245.jpg",
+   "label": 1,
+   "water_pct": 58.98
+  },
+  {
+   "file": "flood_146.jpg",
+   "label": 1,
+   "water_pct": 61.73
+  },
+  {
+   "file": "flood_459.jpg",
+   "label": 1,
+   "water_pct": 73.57
+  },
+  {
+   "file": "flood_094.jpg",
+   "label": 1,
+   "water_pct": 33.13
+  },
+  {
+   "file": "flood_083.jpg",
+   "label": 1,
+   "water_pct": 25.87
+  },
+  {
+   "file": "flood_328.jpg",
+   "label": 1,
+   "water_pct": 55.35
+  },
+  {
+   "file": "flood_521.jpg",
+   "label": 1,
+   "water_pct": 60.49
+  },
+  {
+   "file": "flood_502.jpg",
+   "label": 1,
+   "water_pct": 49.41
+  },
+  {
+   "file": "flood_112.jpg",
+   "label": 1,
+   "water_pct": 52.09
+  },
+  {
+   "file": "flood_309.jpg",
+   "label": 1,
+   "water_pct": 73.82
+  },
+  {
+   "file": "flood_299.jpg",
+   "label": 1,
+   "water_pct": 64.85
+  },
+  {
+   "file": "flood_128.jpg",
+   "label": 1,
+   "water_pct": 68.26
+  },
+  {
+   "file": "flood_341.jpg",
+   "label": 1,
+   "water_pct": 49.82
+  },
+  {
+   "file": "flood_209.jpg",
+   "label": 1,
+   "water_pct": 67.87
+  },
+  {
+   "file": "flood_295.jpg",
+   "label": 1,
+   "water_pct": 58.83
+  },
+  {
+   "file": "flood_456.jpg",
+   "label": 1,
+   "water_pct": 45.38
+  },
+  {
+   "file": "flood_325.jpg",
+   "label": 1,
+   "water_pct": 58.73
+  },
+  {
+   "file": "flood_248.jpg",
+   "label": 1,
+   "water_pct": 43.88
+  },
+  {
+   "file": "normal_038.jpg",
+   "label": 0,
+   "water_pct": 23.03
+  },
+  {
+   "file": "normal_024.jpg",
+   "label": 0,
+   "water_pct": 29.7
+  },
+  {
+   "file": "normal_025.jpg",
+   "label": 0,
+   "water_pct": 53.81
+  },
+  {
+   "file": "normal_106.jpg",
+   "label": 0,
+   "water_pct": 28.92
+  },
+  {
+   "file": "normal_119.jpg",
+   "label": 0,
+   "water_pct": 8.17
+  },
+  {
+   "file": "normal_005.jpg",
+   "label": 0,
+   "water_pct": 17.69
+  },
+  {
+   "file": "normal_079.jpg",
+   "label": 0,
+   "water_pct": 24.85
+  },
+  {
+   "file": "normal_085.jpg",
+   "label": 0,
+   "water_pct": 30.51
+  },
+  {
+   "file": "normal_034.jpg",
+   "label": 0,
+   "water_pct": 35.76
+  },
+  {
+   "file": "normal_061.jpg",
+   "label": 0,
+   "water_pct": 35.6
+  },
+  {
+   "file": "normal_009.jpg",
+   "label": 0,
+   "water_pct": 56.6
+  },
+  {
+   "file": "normal_012.jpg",
+   "label": 0,
+   "water_pct": 72.74
+  },
+  {
+   "file": "normal_087.jpg",
+   "label": 0,
+   "water_pct": 10.73
+  },
+  {
+   "file": "normal_097.jpg",
+   "label": 0,
+   "water_pct": 33.55
+  },
+  {
+   "file": "normal_017.jpg",
+   "label": 0,
+   "water_pct": 15.64
+  },
+  {
+   "file": "normal_020.jpg",
+   "label": 0,
+   "water_pct": 29.16
+  },
+  {
+   "file": "normal_115.jpg",
+   "label": 0,
+   "water_pct": 15.21
+  },
+  {
+   "file": "normal_011.jpg",
+   "label": 0,
+   "water_pct": 37.84
+  },
+  {
+   "file": "normal_090.jpg",
+   "label": 0,
+   "water_pct": 35.82
+  },
+  {
+   "file": "normal_070.jpg",
+   "label": 0,
+   "water_pct": 37.95
+  },
+  {
+   "file": "normal_088.jpg",
+   "label": 0,
+   "water_pct": 41.1
+  },
+  {
+   "file": "normal_051.jpg",
+   "label": 0,
+   "water_pct": 27.43
+  },
+  {
+   "file": "normal_091.jpg",
+   "label": 0,
+   "water_pct": 37.82
+  },
+  {
+   "file": "normal_068.jpg",
+   "label": 0,
+   "water_pct": 15.69
+  },
+  {
+   "file": "normal_036.jpg",
+   "label": 0,
+   "water_pct": 18.7
+  },
+  {
+   "file": "normal_067.jpg",
+   "label": 0,
+   "water_pct": 27.83
+  },
+  {
+   "file": "normal_031.jpg",
+   "label": 0,
+   "water_pct": 21.61
+  },
+  {
+   "file": "normal_028.jpg",
+   "label": 0,
+   "water_pct": 39.62
+  },
+  {
+   "file": "normal_108.jpg",
+   "label": 0,
+   "water_pct": 18.39
+  },
+  {
+   "file": "normal_076.jpg",
+   "label": 0,
+   "water_pct": 32.5
+  },
+  {
+   "file": "normal_054.jpg",
+   "label": 0,
+   "water_pct": 22.88
+  },
+  {
+   "file": "normal_075.jpg",
+   "label": 0,
+   "water_pct": 42.31
+  },
+  {
+   "file": "normal_096.jpg",
+   "label": 0,
+   "water_pct": 58.3
+  },
+  {
+   "file": "normal_058.jpg",
+   "label": 0,
+   "water_pct": 26.2
+  },
+  {
+   "file": "normal_064.jpg",
+   "label": 0,
+   "water_pct": 28.97
+  },
+  {
+   "file": "normal_113.jpg",
+   "label": 0,
+   "water_pct": 26.92
+  },
+  {
+   "file": "normal_083.jpg",
+   "label": 0,
+   "water_pct": 21.37
+  },
+  {
+   "file": "normal_046.jpg",
+   "label": 0,
+   "water_pct": 16.64
+  },
+  {
+   "file": "normal_103.jpg",
+   "label": 0,
+   "water_pct": 40.42
+  },
+  {
+   "file": "normal_042.jpg",
+   "label": 0,
+   "water_pct": 38.12
+  },
+  {
+   "file": "normal_114.jpg",
+   "label": 0,
+   "water_pct": 14.62
+  },
+  {
+   "file": "normal_015.jpg",
+   "label": 0,
+   "water_pct": 60.44
+  },
+  {
+   "file": "normal_063.jpg",
+   "label": 0,
+   "water_pct": 12.31
+  },
+  {
+   "file": "normal_098.jpg",
+   "label": 0,
+   "water_pct": 19.7
+  },
+  {
+   "file": "normal_043.jpg",
+   "label": 0,
+   "water_pct": 49.19
+  },
+  {
+   "file": "normal_118.jpg",
+   "label": 0,
+   "water_pct": 28.99
+  },
+  {
+   "file": "normal_032.jpg",
+   "label": 0,
+   "water_pct": 33.22
+  },
+  {
+   "file": "normal_003.jpg",
+   "label": 0,
+   "water_pct": 2.14
+  },
+  {
+   "file": "normal_035.jpg",
+   "label": 0,
+   "water_pct": 27.4
+  },
+  {
+   "file": "normal_080.jpg",
+   "label": 0,
+   "water_pct": 20.32
+  },
+  {
+   "file": "normal_029.jpg",
+   "label": 0,
+   "water_pct": 15.8
+  },
+  {
+   "file": "normal_048.jpg",
+   "label": 0,
+   "water_pct": 12.56
+  },
+  {
+   "file": "normal_022.jpg",
+   "label": 0,
+   "water_pct": 46.58
+  },
+  {
+   "file": "normal_077.jpg",
+   "label": 0,
+   "water_pct": 26.39
+  },
+  {
+   "file": "normal_055.jpg",
+   "label": 0,
+   "water_pct": 28.08
+  },
+  {
+   "file": "normal_008.jpg",
+   "label": 0,
+   "water_pct": 57.28
+  },
+  {
+   "file": "normal_013.jpg",
+   "label": 0,
+   "water_pct": 28.01
+  },
+  {
+   "file": "normal_099.jpg",
+   "label": 0,
+   "water_pct": 33.98
+  },
+  {
+   "file": "normal_010.jpg",
+   "label": 0,
+   "water_pct": 40.13
+  },
+  {
+   "file": "normal_066.jpg",
+   "label": 0,
+   "water_pct": 36.21
+  }
+ ]
+}

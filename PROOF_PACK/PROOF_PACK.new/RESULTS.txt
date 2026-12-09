@@ -1,0 +1,305 @@
+SARVision proof pack — verifier output
+Generated: 2026-12-09 02:28 UTC
+
+==============================================================
+verify/v1_classifier.py
+==============================================================
+class              n  precision   recall       F1
+Forest           345     0.9884   0.9855   0.9869
+Desert           101     0.9901   0.9901   0.9901
+Highway          260     0.9801   0.9462   0.9628
+Residential      332     0.9850   0.9910   0.9880
+River            275     0.9536   0.9709   0.9622
+Sea/Lake         341     0.9883   0.9883   0.9883
+Industrial       274     0.9819   0.9927   0.9873
+
+test images in matrix : 1928   (report n_test 1928)
+accuracy  recomputed  : 0.980809   reported 0.980809
+macro-F1  recomputed  : 0.980796   reported 0.980796
+
+RESULT: PASS - every reported figure recomputes exactly
+
+Training mode: head - the ResNet50 backbone was FROZEN; only the classifier head was
+trained. This scores below a full fine-tune and that is stated in
+the report's own 'note' field:
+  head-only: the ResNet50 backbone is frozen ImageNet, only the classifier head was trained. Expect this to score below a full fine-tune, but it is trained and evaluated on clean splits.
+[exit 0]
+
+==============================================================
+verify/v3_flood_sar.py
+==============================================================
+A. PAKISTAN 2022 -- real before/after pairs of the same ground
+   pairs: 456   geometry warnings: 186 (40.8%)
+   Pearson r (measured vs annotated flood %): 0.7350
+   tile flooded if annotated>=5% and measured>=2%:
+      precision 0.619  recall 0.830  F1 0.709   TP117 FP72 FN24 TN243
+   UNDERESTIMATE: on 98 tiles annotated >=20% flood,
+      annotation averages 57.4% and the module measures 23.7% (2.42x low)
+   on 276 tiles annotated 0% flood: median measured 0.00%
+
+B. SEN1FLOODS11 -- single-date segmentation vs hand-drawn pixel masks
+   Precision 0.9888, recall 0.1807. The segmentation is highly pure -- almost everything it calls water is water -- but recovers only 18% of hand-labelled flood extent.
+   why recall is low (from the validation's own record):
+     - Hand labels mark flood EXTENT, including water under vegetation and water roughened by wind. Neither is radar-dark, so VV thresholding cannot see them
+     - The threshold is set 10 dB below the scene's 80th-percentile backscatter, which assumes that percentile is land. In Sri Lanka (98% water) and Pakistan
+
+C. SENTINEL-2 -- independent optical sensor, BOTH dates reported
+   2025-10-01, 90 days before the SAR scene, cloudy
+      unusable (cloud) 58.83%   sites 5
+      precision 0.1632  recall 0.0338  IoU 0.0288
+   2025-03-15, 290 days before the SAR scene, cloud-free
+      unusable (cloud) 1.33%   sites 8
+      precision 0.5229  recall 0.79  IoU 0.4591
+   Both are reported because picking the better one would be choosing
+   the answer. The cloudy date scores badly and is shown anyway.
+   caveat: Both references predate the SAR acquisition by months, and Bengaluru tanks shrink between monsoon and dry season, so some disagreement is real change. These are
+
+RESULT: figures above are recomputed from the raw per-tile rows,
+        not copied from any summary.
+[exit 0]
+
+==============================================================
+verify/v4_flood_photo.py
+==============================================================
+flooded photos     n= 60  mean water  52.76% of frame
+not-flooded photos n= 60  mean water  30.49% of frame
+
+threshold       P       R      F1   TP  FP  FN  TN
+       5%   0.504   1.000   0.670   60  59   0   1
+      10%   0.508   1.000   0.674   60  58   0   2
+      15%   0.526   1.000   0.690   60  54   0   6
+      20%   0.571   1.000   0.727   60  45   0  15
+      25%   0.602   0.983   0.747   59  39   1  21
+      30%   0.690   0.967   0.806   58  26   2  34
+      35%   0.724   0.917   0.809   55  21   5  39
+      40%   0.812   0.867   0.839   52  12   8  48
+      45%   0.843   0.717   0.775   43   8  17  52
+      50%   0.854   0.583   0.693   35   6  25  54
+      55%   0.839   0.433   0.571   26   5  34  55
+      60%   0.895   0.283   0.430   17   2  43  58
+      65%   0.909   0.167   0.282   10   1  50  59
+      70%   0.800   0.067   0.123    4   1  56  59
+
+best: threshold 40%  precision 0.812  recall 0.867  F1 0.839
+stored summary matches recomputation: True
+
+WHAT THIS NUMBER IS NOT
+  It is a decision about the WHOLE PHOTOGRAPH, not pixel accuracy.
+  No pixel masks exist for these images, so how closely the
+  highlighted region matches the real water is NOT measured.
+  The detector is a water segmenter, not a trained flood model.
+
+RESULT: PASS
+[exit 0]
+
+==============================================================
+verify/v6_training.py
+==============================================================
+TRAINING RUN
+  modality        : dual
+  mode            : head  (frozen backbone, head only)
+  train / val / test : 13889 / 3473 / 1928
+
+ARCHITECTURE AND HYPERPARAMETERS  (from scripts/retrain_clean.py)
+  backbone      : ResNet50, ImageNet weights, FROZEN
+  head          : Dense(256, relu, L2 1e-4) -> Dropout(0.4) -> Dense(7, softmax)
+  optimizer     : Adam, learning rate 1e-3
+  loss          : categorical cross-entropy
+  epochs asked  : 60
+  run style     : --full-epochs (early stopping OFF; all 60 run,
+                  best epoch kept via ModelCheckpoint)
+
+epoch  train acc  train loss   val acc  val loss
+    1     0.8734      0.4085    0.9626   0.15784
+    2     0.9613      0.1598    0.9735   0.13319
+    3     0.9685      0.1309    0.9773   0.12233
+    4     0.9788      0.1085    0.9755   0.12120
+    5     0.9816      0.0948    0.9747   0.11980
+    6     0.9853      0.0859    0.9755   0.11662
+    7     0.9875      0.0788    0.9781   0.11219
+    8     0.9886      0.0727    0.9775   0.11120
+    9     0.9910      0.0679    0.9741   0.12660
+   10     0.9915      0.0650    0.9773   0.11340
+   11     0.9922      0.0614    0.9758   0.11610
+   12     0.9922      0.0612    0.9764   0.11073
+   13     0.9935      0.0579    0.9796   0.10865
+   14     0.9924      0.0578    0.9724   0.11846
+   15     0.9913      0.0588    0.9764   0.11310
+   16     0.9950      0.0508    0.9741   0.11538
+   17     0.9957      0.0476    0.9732   0.11970
+   18     0.9961      0.0442    0.9798   0.10690
+   19     0.9981      0.0404    0.9796   0.10387
+   20     0.9977      0.0400    0.9784   0.10521
+   21     0.9985      0.0376    0.9796   0.10411
+   22     0.9991      0.0359    0.9793   0.10554
+   23     0.9991      0.0349    0.9787   0.10745
+   24     0.9992      0.0342    0.9790   0.10197
+   25     0.9991      0.0335    0.9801   0.10064
+   26     0.9995      0.0323    0.9816   0.09977
+   27     0.9992      0.0316    0.9798   0.09954
+   28     0.9991      0.0319    0.9793   0.10212
+   29     0.9997      0.0308    0.9787   0.10169
+   30     0.9993      0.0303    0.9798   0.09872
+   31     0.9994      0.0300    0.9801   0.09761
+   32     0.9998      0.0291    0.9801   0.09660
+   33     0.9993      0.0290    0.9807   0.09812
+   34     0.9996      0.0284    0.9790   0.09858
+   35     0.9992      0.0284    0.9804   0.09594
+   36     0.9997      0.0278    0.9798   0.09499
+   37     0.9998      0.0267    0.9798   0.09585
+   38     0.9996      0.0267    0.9801   0.09377
+   39     0.9998      0.0259    0.9798   0.09353
+   40     0.9996      0.0255    0.9790   0.09385
+   41     0.9994      0.0256    0.9804   0.09320
+   42     0.9996      0.0253    0.9810   0.09496
+   43     0.9996      0.0248    0.9807   0.09107
+   44     0.9995      0.0248    0.9816   0.08992
+   45     0.9997      0.0239    0.9796   0.09170
+   46     0.9997      0.0235    0.9798   0.09189
+   47     0.9998      0.0231    0.9816   0.09135
+   48     0.9996      0.0229    0.9813   0.08896
+   49     0.9999      0.0225    0.9804   0.08919
+   50     0.9998      0.0219    0.9813   0.09073
+   51     0.9996      0.0217    0.9801   0.08930
+   52     0.9997      0.0216    0.9790   0.08897
+   53     0.9993      0.0216    0.9810   0.08696  <-- best val_loss, weights kept from here
+   54     0.9998      0.0209    0.9813   0.08735
+   55     0.9997      0.0205    0.9793   0.08776
+   56     0.9999      0.0204    0.9798   0.08749
+   57     0.9999      0.0198    0.9796   0.08863
+   58     0.9996      0.0198    0.9790   0.08857
+   59     0.9997      0.0196    0.9790   0.08794
+   60     0.9997      0.0195    0.9787   0.08802
+
+  [ok ] epochs in log match report                 60 vs 60
+  [ok ] best val_loss matches report               0.08695657 vs 0.08695657
+  [ok ] every requested epoch ran                  60 of 60
+  [ok ] best weights kept, not the last epoch's    best epoch 53, last 60
+
+At the restored epoch (53): train acc 0.9993, val acc 0.9810, gap +0.0183
+By the final epoch:      train acc 0.9997, val acc 0.9787, gap +0.0210
+  The gap widened after the restored epoch (+0.0183 -> +0.0210): the classic overfitting signature.
+  Either way the kept weights are the best epoch's, not the last.
+  7 of the 7 epochs after the best had a worse val_loss.
+
+Held-out TEST accuracy (never seen in training or model selection): 0.9808
+Validation accuracy at the restored epoch:                        0.9810
+  Test below val is expected: val chose the stopping point, test did not.
+
+RESULT: PASS - the log and the report describe the same run
+[exit 0]
+
+==============================================================
+verify/v7_data_provenance.py
+==============================================================
+IMAGES PER CLASS, PER SPLIT
+class            train     val    test   total
+Desert             728     182     101    1011
+Forest            2484     621     345    3450
+Highway           1873     468     260    2601
+Industrial        1974     494     274    2742
+Residential       2394     599     332    3325
+River             1981     495     275    2751
+Sea/Lake          2455     614     341    3410
+ALL              13889    3473    1928   19290
+
+SOURCE DATASET x CLASS  (training split)
+class                  EuroSAT        RESISC45         SEN12MS  SEN12MS held-o
+Desert                       0             504             217               7
+Forest                    2157             111             216               0
+Highway                   1800               0              73               0
+Industrial                1798             110              66               0
+Residential               2160               0             217              17
+River                     1804             104              73               0
+Sea/Lake                  2151             117             187               0
+
+SOURCE CONFOUND -- READ THIS
+  'Desert' contains NO EuroSAT images at all. Its sources are: RESISC45, SEN12MS, SEN12MS held-out scene.
+
+  Every other class is predominantly EuroSAT. That means a model
+  could separate these classes partly by SOURCE-DATASET artefacts
+  -- sensor, resolution, compression, colour processing -- rather
+  than by land cover.
+
+  This is NOT fixed by the split rebuild. The split rebuild made
+  train/val/test pixel-disjoint and created a real test set; it
+  could not remove this confound, because EuroSAT has no Desert
+  class to draw from.
+
+  Consequence: treat the per-class score for any class listed
+  above as an UPPER BOUND. A near-perfect score there is weak
+  evidence of land-cover understanding.
+
+RESULT: reported, not asserted -- the matrix above is computed from
+        the split CSVs' own source column.
+[exit 0]
+
+==============================================================
+verify/v2_splits_disjoint.py --quick
+==============================================================
+train:    302 files,    302 unique pixel hashes, 0 duplicate(s) within the split
+val  :    316 files,    316 unique pixel hashes, 0 duplicate(s) within the split
+test :    322 files,    322 unique pixel hashes, 0 duplicate(s) within the split
+
+train vs test : 0 shared image(s)  clean
+val   vs test : 0 shared image(s)  clean
+train vs val  : 0 shared image(s)  clean
+
+RESULT: PASS - no image appears in more than one split
+[exit 0]
+
+==============================================================
+verify/v5_routes_live.py 
+==============================================================
+model file in use : sar_resnet50_dual_clean.keras
+model is trained  : True
+
+  GET  /                                           200  expected 200  ok
+  POST /classify                                   200  expected 200  ok
+  POST /match                                      200  expected 200  ok
+  POST /inspect                                    200  expected 200  ok
+  GET  /contributions/stats                        200  expected 200  ok
+  GET  /contributions/gallery                      200  expected 200  ok
+  POST /disaster_compare                           200  expected 200  ok
+  POST /disaster_compare (size mismatch refused)   400  expected 400  ok
+  POST /flood_photo (single photo)                 200  expected 200  ok
+  POST /flood_photo (no image refused)             400  expected 400  ok
+
+RESULT: PASS - every route responded as expected
+[exit 0]
+
+==============================================================
+verify/v8_cross_source.py 
+==============================================================
+Hold out one source of one class, retrain, test on that source.
+
+class      source held out   dropped   kept  recall on unseen    n
+Desert     SEN12MS               217    511              0.0%   30
+Forest     SEN12MS               216   2268              0.0%   30
+Sea/Lake   SEN12MS               187   2268             88.5%   26
+River      SEN12MS                73   1908              0.0%   10
+
+WHAT THIS MEANS
+  3 of 4 classes collapse below 50% recall when
+  one source is held out: Desert, Forest, River.
+
+  SEN12MS is Sentinel-1 SAR; EuroSAT and RESISC45 are optical. So
+  holding out SEN12MS removes a class's SAR examples while leaving
+  its optical ones. The collapse means the frozen ImageNet backbone
+  does NOT produce features that transfer between SAR and optical:
+  the model learns 'optical forest' and 'SAR forest' separately.
+
+  CONSEQUENCE. The deployed model saw every source during training,
+  so its 98% test accuracy is valid for data like its training data.
+  It is NOT evidence the model would handle a new sensor. Do not
+  claim sensor-independence.
+
+  The documented Desert source confound is one instance of this
+  general weakness, not a separate defect.
+
+  Caveat: held-out test counts are small (10-70 images). These are
+  directional, not precise.
+
+RESULT: reported, not asserted.
+[exit 0]
+
