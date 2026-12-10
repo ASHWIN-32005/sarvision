@@ -697,20 +697,18 @@ required credits are in **[ATTRIBUTION.md](ATTRIBUTION.md)**.
 
 ## Trained model
 
-The weights are **not in this repository** — a `.keras` file is ~97 MB and
-GitHub's limit is 100 MB per file, with no headroom. Either:
+`models/sar_resnet50_dual_clean.keras` **is in this repository** (93 MB, under
+GitHub's 100 MB per-file limit). Clone the repo and it is already in place.
 
-* download `sar_resnet50_dual_clean.keras` from this repository's
-  **Releases** page and put it in `models/`, or
-* rebuild it: `python scripts/retrain_clean.py --modality dual --mode head
-  --epochs 60 --full-epochs --seed 42` — the seed is fixed, so this
-  reproduces the published result exactly.
+To rebuild it instead: `python scripts/retrain_clean.py --modality dual --mode
+head --epochs 60 --full-epochs --seed 42` — the seed is fixed, so this
+reproduces the published result exactly.
 
 Without weights the app still runs, on an untrained head, and says so.
 
 ## Evidence
 
-`PROOF_PACK/` holds seven verifier scripts that recompute every headline
+`PROOF_PACK/` holds nine verifier scripts that recompute every headline
 number from raw artefacts. Three need nothing but Python:
 
 ```bash
@@ -718,3 +716,26 @@ python3 PROOF_PACK/verify/v1_classifier.py      # accuracy from the confusion ma
 python3 PROOF_PACK/verify/v6_training.py        # epochs, LR schedule, best epoch
 python3 PROOF_PACK/verify/v7_data_provenance.py # class x source, and a confound we did not fix
 ```
+
+## References and image download links
+
+**To download the exact images used and try the app:** every one of the 650
+bundled images has its own direct download link in
+**[SAMPLE_IMAGES.md](SAMPLE_IMAGES.md)**. Each link is a
+`raw.githubusercontent.com` URL — one click downloads one image, with no
+account, no sign-in and no dataset archive to unpack.
+
+**To cite the datasets:** full citations, DOIs and open-access links are in
+**[REFERENCES.md](REFERENCES.md)**. All links verified working on 10 December 2026.
+
+| # | Dataset | Citable link | Licence |
+|---|---|---|---|
+| 1 | EuroSAT | [zenodo.org/records/7711810](https://zenodo.org/records/7711810) | MIT |
+| 2 | SEN12MS | [doi.org/10.5194/isprs-annals-IV-2-W7-153-2019](https://doi.org/10.5194/isprs-annals-IV-2-W7-153-2019) | CC BY 4.0 |
+| 3 | NWPU-RESISC45 | [doi.org/10.1109/JPROC.2017.2675998](https://doi.org/10.1109/JPROC.2017.2675998) | Research use only, not redistributed |
+| 4 | Kuro Siwo | [arxiv.org/abs/2311.12056](https://arxiv.org/abs/2311.12056) | MIT |
+| 5 | AIDER | [zenodo.org/records/3888300](https://zenodo.org/records/3888300) | CC BY 4.0 |
+| 6 | Sen1Floods11 | [CVPRW 2020](https://openaccess.thecvf.com/content_CVPRW_2020/html/w11/Bonafilia_Sen1Floods11_A_Georeferenced_Dataset_to_Train_and_Test_Deep_Learning_CVPRW_2020_paper.html) | See repository |
+| 7 | Copernicus Sentinel-1/2 | [dataspace.copernicus.eu](https://dataspace.copernicus.eu/) | Copernicus open |
+
+*Contains modified Copernicus Sentinel data (2023, 2025).*
