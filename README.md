@@ -1,4 +1,4 @@
-# SAR Land-Cover Classification — Review-1 Prototype
+# SAR Land-Cover Classification 
 
 **Project:** Deep Learning Based Multi Source Satellite Image Matching
 **Scope of this build:** Module 1 (ResNet50 classification + Grad-CAM),
